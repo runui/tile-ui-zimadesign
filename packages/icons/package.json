@@ -1,6 +1,6 @@
 {
 	"name": "@tile-ui/theme-zimadesign-icons",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"description": "Clean-room MIT geometric icon set for @tile-ui/theme-zimadesign (Raw SVG, Sprite, Core, React, Vue, Solid)",
 	"keywords": [
 		"icons",

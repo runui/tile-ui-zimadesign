@@ -1,6 +1,6 @@
 {
 	"name": "@tile-ui/theme-zimadesign",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"description": "Opt-in ZimaDesign 2.0 appearance for Tile UI with dynamic light and dark modes",
 	"keywords": [
 		"css-variables",

@@ -1,6 +1,6 @@
 {
 	"name": "@tile-ui/theme-zimadesign-fonts",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"description": "Offline self-hosted SIL OFL 1.1 variable fonts (Inter, Space Grotesk, JetBrains Mono) for @tile-ui/theme-zimadesign",
 	"keywords": [
 		"fonts",
