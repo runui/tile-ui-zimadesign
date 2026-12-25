@@ -59,7 +59,8 @@
 	},
 	"scripts": {
 		"build": "node scripts/build.mjs",
-		"test": "node --test test/*.test.mjs"
+		"test": "node --test test/*.test.mjs",
+		"release": "release-it"
 	},
 	"peerDependencies": {
 		"react": ">=18.0.0",

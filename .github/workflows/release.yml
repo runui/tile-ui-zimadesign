@@ -3,9 +3,13 @@ name: Release
 on:
     push:
         tags:
-            - 'theme/v*'
-            - 'fonts/v*'
-            - 'icons/v*'
+            - 'theme/v*.*.*'
+            - 'fonts/v*.*.*'
+            - 'icons/v*.*.*'
+
+concurrency:
+    group: publish-${{ github.ref_name }}
+    cancel-in-progress: false
 
 permissions:
     contents: read
@@ -14,28 +18,117 @@ permissions:
 jobs:
     publish:
         runs-on: ubuntu-latest
+        env:
+            PACKAGE_TAG: ${{ github.ref_name }}
         steps:
-            - uses: actions/checkout@v4
-            - uses: pnpm/action-setup@v4
+            - name: Checkout repository
+              uses: actions/checkout@v6
+
+            - name: Setup pnpm
+              uses: pnpm/action-setup@v4
               with:
                   version: 9.15.0
-            - uses: actions/setup-node@v4
+
+            - name: Setup Node.js
+              uses: actions/setup-node@v6
               with:
-                  node-version: 22
-                  registry-url: https://registry.npmjs.org
-                  cache: pnpm
-            - run: pnpm install --frozen-lockfile
-            - run: pnpm build && pnpm registry:build && pnpm docs:build && pnpm check:generated && pnpm test
-            - name: Publish targeted package
+                  node-version: '25'
+                  registry-url: 'https://registry.npmjs.org'
+                  cache: 'pnpm'
+
+            - name: Resolve package from tag
               run: |
-                  TAG="${GITHUB_REF_NAME}"
-                  PKG="${TAG%%/*}"
-                  case "$PKG" in
-                    theme) FILTER="@tile-ui/theme-zimadesign" ;;
-                    fonts) FILTER="@tile-ui/theme-zimadesign-fonts" ;;
-                    icons) FILTER="@tile-ui/theme-zimadesign-icons" ;;
-                    *) echo "Unknown package prefix: $PKG" && exit 1 ;;
+                  PACKAGE_NAME="${PACKAGE_TAG%%/*}"
+                  TAG_VERSION="${PACKAGE_TAG#*/}"
+                  TAG_VERSION="${TAG_VERSION#v}"
+
+                  case "$PACKAGE_NAME" in
+                    theme)
+                      PACKAGE_DIR="packages/theme"
+                      PACKAGE_FULL_NAME="@tile-ui/theme-zimadesign"
+                      ;;
+                    fonts)
+                      PACKAGE_DIR="packages/fonts"
+                      PACKAGE_FULL_NAME="@tile-ui/theme-zimadesign-fonts"
+                      ;;
+                    icons)
+                      PACKAGE_DIR="packages/icons"
+                      PACKAGE_FULL_NAME="@tile-ui/theme-zimadesign-icons"
+                      ;;
+                    *)
+                      echo "Unsupported package tag: $PACKAGE_TAG" >&2
+                      exit 1
+                      ;;
                   esac
-                  pnpm --filter "$FILTER" publish --access public --provenance --no-git-checks
-              env:
-                  NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+
+                  echo "PACKAGE_NAME=$PACKAGE_NAME" >> "$GITHUB_ENV"
+                  echo "PACKAGE_DIR=$PACKAGE_DIR" >> "$GITHUB_ENV"
+                  echo "PACKAGE_FULL_NAME=$PACKAGE_FULL_NAME" >> "$GITHUB_ENV"
+                  echo "TAG_VERSION=$TAG_VERSION" >> "$GITHUB_ENV"
+
+            - name: Verify tag matches package version
+              run: |
+                  node -e '
+                  const fs = require("node:fs");
+                  const path = require("node:path");
+                  const pkgDir = process.env.PACKAGE_DIR;
+                  const expected = process.env.TAG_VERSION;
+                  const file = path.join(process.cwd(), pkgDir, "package.json");
+                  const json = JSON.parse(fs.readFileSync(file, "utf8"));
+                  if (json.version !== expected) {
+                    throw new Error(`${json.name} version ${json.version} does not match tag ${expected}`);
+                  }
+                  '
+
+            - name: Check if version is already published
+              id: npm_check
+              run: |
+                  set +e
+                  node -e '
+                  (async () => {
+                    const pkg = process.env.PACKAGE_FULL_NAME;
+                    const version = process.env.TAG_VERSION;
+                    const url = `https://registry.npmjs.org/${encodeURIComponent(pkg)}/${encodeURIComponent(version)}`;
+                    const res = await fetch(url);
+                    if (res.status === 200) {
+                      console.log(`${pkg}@${version} is already published on npm; skipping publish.`);
+                      process.exit(0);
+                    }
+                    if (res.status === 404) {
+                      console.log(`${pkg}@${version} is not yet published on npm.`);
+                      process.exit(1);
+                    }
+                    console.error(`Unexpected registry status ${res.status} checking ${url}`);
+                    process.exit(2);
+                  })().catch((err) => {
+                    console.error(err);
+                    process.exit(2);
+                  });
+                  '
+                  status=$?
+                  set -e
+                  if [ "$status" -eq 0 ]; then
+                    echo "already_published=true" >> "$GITHUB_OUTPUT"
+                  elif [ "$status" -eq 1 ]; then
+                    echo "already_published=false" >> "$GITHUB_OUTPUT"
+                  else
+                    exit "$status"
+                  fi
+
+            - name: Install dependencies
+              if: steps.npm_check.outputs.already_published != 'true'
+              run: pnpm install --frozen-lockfile
+
+            - name: Build and verify target package
+              if: steps.npm_check.outputs.already_published != 'true'
+              run: |
+                  pnpm --filter "$PACKAGE_FULL_NAME" build
+                  if [ "$PACKAGE_NAME" = "theme" ]; then
+                    pnpm --filter "$PACKAGE_FULL_NAME" registry:build
+                    pnpm --filter "$PACKAGE_FULL_NAME" check:generated
+                  fi
+                  pnpm --filter "$PACKAGE_FULL_NAME" test
+
+            - name: Publish target package
+              if: steps.npm_check.outputs.already_published != 'true'
+              run: pnpm --filter "$PACKAGE_FULL_NAME" publish --access public --provenance --no-git-checks

@@ -1,0 +1,11 @@
+{
+	"npm": {
+		"publish": false
+	},
+	"git": {
+		"commitMessage": "chore(fonts): release v${version}",
+		"tagName": "fonts/v${version}",
+		"tagAnnotation": "fonts/v${version}",
+		"requireCleanWorkingDir": false
+	}
+}

@@ -23,3 +23,47 @@ Run the full verification suite before opening a pull request:
 ```bash
 pnpm verify
 ```
+
+## Releasing Packages
+
+Publishable packages under `packages/`:
+
+- `theme` → `@tile-ui/theme-zimadesign`
+- `fonts` → `@tile-ui/theme-zimadesign-fonts`
+- `icons` → `@tile-ui/theme-zimadesign-icons`
+
+### Release Commands
+
+Use the root release orchestrator ([`scripts/release.mjs`](./scripts/release.mjs)), powered by `release-it`:
+
+```bash
+# Release all packages (single commit + per-package tags, prompts to push)
+pnpm release
+pnpm release minor
+pnpm release --dry-run
+
+# Release a single package (runs package-level release-it commit/tag/push)
+pnpm release theme
+pnpm release fonts minor
+pnpm release icons 0.2.0
+```
+
+### Release Tag Format
+
+GitHub Actions (`.github/workflows/release.yml`) publishes packages on package-scoped tags:
+
+```bash
+theme/v<version>
+fonts/v<version>
+icons/v<version>
+```
+
+Note that GitHub skips `push` workflow triggers when pushing more than 3 tags in a single command.
+
+### npm Trusted Publishing Setup
+
+[`.github/workflows/release.yml`](./.github/workflows/release.yml) publishes through npm Trusted Publishing with OIDC (`id-token: write`, no `NPM_TOKEN` required). For each published package on npmjs.com, configure a Trusted Publisher matching:
+
+- Repository: `runui/tile-ui-zimadesign`
+- Workflow filename: `release.yml`
+- Package name: `@tile-ui/theme-zimadesign` / `@tile-ui/theme-zimadesign-fonts` / `@tile-ui/theme-zimadesign-icons`
