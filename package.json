@@ -3,7 +3,15 @@
 	"version": "0.1.0",
 	"private": true,
 	"description": "Independent open-source ZimaDesign 2.0 theme, offline variable fonts, cross-framework icon set, and Figma design kit for Tile UI",
+	"homepage": "https://runui.github.io/tile-ui-zimadesign/",
+	"bugs": {
+		"url": "https://github.com/runui/tile-ui-zimadesign/issues"
+	},
 	"license": "MIT",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/runui/tile-ui-zimadesign.git"
+	},
 	"type": "module",
 	"scripts": {
 		"build": "pnpm --filter @tile-ui/theme-zimadesign build && pnpm --filter @tile-ui/theme-zimadesign-fonts build && pnpm --filter @tile-ui/theme-zimadesign-icons build",

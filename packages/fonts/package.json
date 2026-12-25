@@ -13,14 +13,14 @@
 		"woff2",
 		"zimadesign"
 	],
-	"homepage": "https://github.com/zmide/tile-ui-zimadesign/tree/main/packages/fonts",
+	"homepage": "https://github.com/runui/tile-ui-zimadesign/tree/main/packages/fonts",
 	"bugs": {
-		"url": "https://github.com/zmide/tile-ui-zimadesign/issues"
+		"url": "https://github.com/runui/tile-ui-zimadesign/issues"
 	},
 	"license": "MIT AND OFL-1.1",
 	"repository": {
 		"type": "git",
-		"url": "git+https://github.com/zmide/tile-ui-zimadesign.git",
+		"url": "git+https://github.com/runui/tile-ui-zimadesign.git",
 		"directory": "packages/fonts"
 	},
 	"files": [

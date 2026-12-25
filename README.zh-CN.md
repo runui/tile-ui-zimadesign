@@ -1,6 +1,6 @@
 # @tile-ui/theme-zimadesign
 
-[English](./README.md) | [简体中文](./README.zh-CN.md)
+[English](./README.md) | [简体中文](./README.zh-CN.md) | [在线示例](https://runui.github.io/tile-ui-zimadesign/)
 
 面向 [Tile UI](https://github.com/zmide/tile-ui) 的独立开源 **ZimaDesign 2.0** 主题包、离线可变字体包、跨框架几何图标包与组件化离线 Figma 设计资产套件。
 
@@ -75,7 +75,7 @@ import { SettingsIcon, HardDriveIcon } from '@tile-ui/theme-zimadesign-icons/sol
 可通过生成产物 [`packages/theme/registry/theme-zimadesign.json`](./packages/theme/registry/theme-zimadesign.json) 将纯 Sass 文件复制到项目中：
 
 ```bash
-pnpm dlx shadcn@latest add https://raw.githubusercontent.com/zmide/tile-ui-zimadesign/main/packages/theme/registry/theme-zimadesign.json
+pnpm dlx shadcn@latest add https://raw.githubusercontent.com/runui/tile-ui-zimadesign/main/packages/theme/registry/theme-zimadesign.json
 ```
 
 安装后从入口导入 `styles/themes/zimadesign.scss`。所有 partial 文件均隔离在 `styles/themes/zimadesign/` 子目录中，不会与 `@tile-ui/theme-kumo` 冲突。
@@ -104,8 +104,9 @@ pnpm dlx shadcn@latest add https://raw.githubusercontent.com/zmide/tile-ui-zimad
 }
 ```
 
-## 设计规范与组件化 Figma 离线设计文件
+## 在线示例、设计规范与组件化 Figma 离线设计文件
 
+- 在线示例：[https://runui.github.io/tile-ui-zimadesign/](https://runui.github.io/tile-ui-zimadesign/)
 - 设计规范文档：[English](./docs/design-spec.md) | [简体中文](./docs/design-spec.zh-CN.md)
 - W3C 设计令牌表（DTCG）：[`docs/tokens/zimadesign.tokens.json`](./docs/tokens/zimadesign.tokens.json)
 - 离线 Figma 设计资产（Variables JSON、分层组件化 SVG 画板、零依赖离线 Figma 组件库生成插件）：[`docs/figma/README.zh-CN.md`](./docs/figma/README.zh-CN.md)

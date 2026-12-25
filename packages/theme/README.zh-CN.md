@@ -1,6 +1,6 @@
 # @tile-ui/theme-zimadesign
 
-[English](./README.md) | [简体中文](./README.zh-CN.md)
+[English](./README.md) | [简体中文](./README.zh-CN.md) | [在线示例](https://runui.github.io/tile-ui-zimadesign/)
 
 为 Tile UI 组件带来纯净的 **ZimaDesign 2.0** 视觉外观（温润中性表面、标志性 Zima Blue、胶囊动作按钮、柔和圆角卡片、悬浮分段 Tabs 与协调暗色模式）。适用于 `@tile-ui/react`、`@tile-ui/vue` 与 `@tile-ui/solid`。
 

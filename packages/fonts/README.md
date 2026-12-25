@@ -1,6 +1,6 @@
 # @tile-ui/theme-zimadesign-fonts
 
-[English](./README.md) | [简体中文](./README.zh-CN.md)
+[English](./README.md) | [简体中文](./README.zh-CN.md) | [Live Playground](https://runui.github.io/tile-ui-zimadesign/#fonts)
 
 Offline, self-hosted SIL OFL 1.1 variable fonts paired with `@tile-ui/theme-zimadesign`. Zero external CDN requests — ideal for local-first dashboards, NAS interfaces, Electron apps, and air-gapped environments.
 

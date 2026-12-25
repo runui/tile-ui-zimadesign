@@ -1,6 +1,6 @@
 # @tile-ui/theme-zimadesign-icons
 
-[English](./README.md) | [简体中文](./README.zh-CN.md)
+[English](./README.md) | [简体中文](./README.zh-CN.md) | [Live Playground](https://runui.github.io/tile-ui-zimadesign/#icons)
 
 72 clean-room MIT geometric SVG icons crafted for `@tile-ui/theme-zimadesign`, spanning everyday UI controls and OS / NAS / hardware / storage / telemetry concepts.
 

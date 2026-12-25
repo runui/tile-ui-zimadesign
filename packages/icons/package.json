@@ -12,14 +12,14 @@
 		"zimadesign",
 		"zimaos"
 	],
-	"homepage": "https://github.com/zmide/tile-ui-zimadesign/tree/main/packages/icons",
+	"homepage": "https://github.com/runui/tile-ui-zimadesign/tree/main/packages/icons",
 	"bugs": {
-		"url": "https://github.com/zmide/tile-ui-zimadesign/issues"
+		"url": "https://github.com/runui/tile-ui-zimadesign/issues"
 	},
 	"license": "MIT",
 	"repository": {
 		"type": "git",
-		"url": "git+https://github.com/zmide/tile-ui-zimadesign.git",
+		"url": "git+https://github.com/runui/tile-ui-zimadesign.git",
 		"directory": "packages/icons"
 	},
 	"files": [

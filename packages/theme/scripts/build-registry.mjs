@@ -33,7 +33,7 @@ export function createRegistryArtifacts() {
 	const manifest = {
 		$schema: 'https://ui.shadcn.com/schema/registry.json',
 		name: 'tile-ui-zimadesign',
-		homepage: 'https://github.com/zmide/tile-ui-zimadesign',
+		homepage: 'https://github.com/runui/tile-ui-zimadesign',
 		items: [
 			{
 				name: item.name,

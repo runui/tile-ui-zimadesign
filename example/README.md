@@ -1,5 +1,7 @@
 # ZimaDesign 2.0 React Playground
 
+Live demo: [https://runui.github.io/tile-ui-zimadesign/](https://runui.github.io/tile-ui-zimadesign/)
+
 A standalone React 19 + TypeScript + Vite showcase demonstrating all three packages in this repository together with `@tile-ui/react` and `@tile-ui/styles`:
 
 - `@tile-ui/theme-zimadesign/theme.css`

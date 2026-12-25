@@ -1,6 +1,6 @@
 # @tile-ui/theme-zimadesign
 
-[English](./README.md) | [简体中文](./README.zh-CN.md)
+[English](./README.md) | [简体中文](./README.zh-CN.md) | [Live Playground](https://runui.github.io/tile-ui-zimadesign/)
 
 Give your Tile UI components a clean **ZimaDesign 2.0** appearance (warm-neutral surfaces, signature Zima Blue, pill action controls, soft rounded cards, floating segmented tabs, and balanced dark mode). Works identically with `@tile-ui/react`, `@tile-ui/vue`, and `@tile-ui/solid`.
 

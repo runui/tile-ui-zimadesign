@@ -1,6 +1,6 @@
 # @tile-ui/theme-zimadesign
 
-[English](./README.md) | [简体中文](./README.zh-CN.md)
+[English](./README.md) | [简体中文](./README.zh-CN.md) | [Live Playground](https://runui.github.io/tile-ui-zimadesign/)
 
 An independent open-source **ZimaDesign 2.0** theme, offline variable font suite, cross-framework icon set, and componentized offline Figma design kit for [Tile UI](https://github.com/zmide/tile-ui).
 
@@ -75,7 +75,7 @@ import { SettingsIcon, HardDriveIcon } from '@tile-ui/theme-zimadesign-icons/sol
 Instead of installing the theme npm package, copy the file-only Sass theme via shadcn CLI using the generated registry artifact [`packages/theme/registry/theme-zimadesign.json`](./packages/theme/registry/theme-zimadesign.json):
 
 ```bash
-pnpm dlx shadcn@latest add https://raw.githubusercontent.com/zmide/tile-ui-zimadesign/main/packages/theme/registry/theme-zimadesign.json
+pnpm dlx shadcn@latest add https://raw.githubusercontent.com/runui/tile-ui-zimadesign/main/packages/theme/registry/theme-zimadesign.json
 ```
 
 Then import `styles/themes/zimadesign.scss` from your app entry. Partials live under `styles/themes/zimadesign/` so they never collide with `@tile-ui/theme-kumo`.
@@ -104,8 +104,9 @@ Then import `styles/themes/zimadesign.scss` from your app entry. Partials live u
 }
 ```
 
-## Design Spec & Offline Figma Kit
+## Design Spec, Live Playground & Offline Figma Kit
 
+- Live Playground: [https://runui.github.io/tile-ui-zimadesign/](https://runui.github.io/tile-ui-zimadesign/)
 - Design Specification: [English](./docs/design-spec.md) | [简体中文](./docs/design-spec.zh-CN.md)
 - W3C Design Tokens (DTCG): [`docs/tokens/zimadesign.tokens.json`](./docs/tokens/zimadesign.tokens.json)
 - Offline Figma Kit (Variables JSON, Native-Importable SVG Component Sheets, and Zero-Dependency Offline Figma Component Kit Plugin): [`docs/figma/README.md`](./docs/figma/README.md)

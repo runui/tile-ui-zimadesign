@@ -1,6 +1,6 @@
 # @tile-ui/theme-zimadesign-fonts
 
-[English](./README.md) | [简体中文](./README.zh-CN.md)
+[English](./README.md) | [简体中文](./README.zh-CN.md) | [在线示例](https://runui.github.io/tile-ui-zimadesign/#fonts)
 
 面向 `@tile-ui/theme-zimadesign` 的离线自托管 SIL OFL 1.1 开源可变字体包。零外部 CDN 请求，原生适配局域网 NAS、离线控制面板与桌面 Web 应用。
 

@@ -1,6 +1,6 @@
 # @tile-ui/theme-zimadesign-icons
 
-[English](./README.md) | [简体中文](./README.zh-CN.md)
+[English](./README.md) | [简体中文](./README.zh-CN.md) | [在线示例](https://runui.github.io/tile-ui-zimadesign/#icons)
 
 为 `@tile-ui/theme-zimadesign` 原创打造的 72 枚 Clean-Room MIT 几何图标集，覆盖日常 UI 控件与 OS / NAS / 硬件 / 存储 / 虚拟化 / 遥测场景。
 
