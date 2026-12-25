@@ -140,6 +140,8 @@ import {
 	type IconName,
 } from '@tile-ui/theme-zimadesign-icons/react';
 
+const REPO_URL = 'https://github.com/runui/tile-ui-zimadesign';
+
 const NAV_SECTIONS = [
 	{ id: 'basics', label: 'Basics & Actions', icon: 'app-store' as IconName },
 	{ id: 'forms', label: 'Settings & Forms', icon: 'settings' as IconName },
@@ -186,6 +188,14 @@ const LIVELINE_POINTS = Array.from({ length: 61 }, (_, i) => ({
 
 const OTP_SLOTS = [0, 1, 2, 3, 4, 5];
 const SNAPSHOT_IDS = [2048, 2047, 2046, 2045, 2044, 2043];
+
+function GitHubIcon() {
+	return (
+		<svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+			<path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z" />
+		</svg>
+	);
+}
 
 function Panel({ title, description, children }: { title: string; description?: string; children: ReactNode }) {
 	return (
@@ -1009,10 +1019,16 @@ export default function App() {
 						ZimaDesign 2.0<span className="brand-sub"> / Tile UI</span>
 					</span>
 				</a>
-				<div className="mode-pill">
-					{dark ? <MoonIcon size={16} /> : <SunIcon size={16} />}
-					<span className="mode-label">{dark ? 'Dark' : 'Light'}</span>
-					<Switch aria-label="Toggle dark mode" checked={dark} onCheckedChange={toggleDarkMode} />
+				<div className="header-actions">
+					<a className="header-link" href={REPO_URL} target="_blank" rel="noopener noreferrer" aria-label="GitHub repository">
+						<GitHubIcon />
+						<span className="header-link-label">GitHub</span>
+					</a>
+					<div className="mode-pill">
+						{dark ? <MoonIcon size={16} /> : <SunIcon size={16} />}
+						<span className="mode-label">{dark ? 'Dark' : 'Light'}</span>
+						<Switch aria-label="Toggle dark mode" checked={dark} onCheckedChange={toggleDarkMode} />
+					</div>
 				</div>
 			</header>
 
@@ -1049,7 +1065,13 @@ export default function App() {
 							@tile-ui/theme-zimadesign · MIT License
 						</span>
 						<span>Design Spec &amp; Offline Figma Kit included in docs/</span>
-						<a href="#main">Back to top</a>
+						<div className="row">
+							<a href={REPO_URL} target="_blank" rel="noopener noreferrer">
+								GitHub
+							</a>
+							<span aria-hidden="true">·</span>
+							<a href="#main">Back to top</a>
+						</div>
 					</footer>
 				</main>
 			</div>
