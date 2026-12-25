@@ -1,0 +1,32 @@
+{
+	"name": "@tile-ui/zimadesign-react-example",
+	"version": "0.0.0",
+	"private": true,
+	"type": "module",
+	"scripts": {
+		"dev": "vite --host 127.0.0.1 --port 3020",
+		"build": "tsc --noEmit && vite build",
+		"preview": "vite preview --host 127.0.0.1 --port 3020",
+		"type:check": "tsc --noEmit"
+	},
+	"dependencies": {
+		"@tile-ui/core": "^1.1.6",
+		"@tile-ui/react": "^1.1.6",
+		"@tile-ui/styles": "^1.1.6",
+		"@tile-ui/theme-zimadesign": "link:../packages/theme",
+		"@tile-ui/theme-zimadesign-fonts": "link:../packages/fonts",
+		"@tile-ui/theme-zimadesign-icons": "link:../packages/icons",
+		"react": "^19.1.0",
+		"react-dom": "^19.1.0"
+	},
+	"devDependencies": {
+		"@types/node": "^22.10.0",
+		"@types/react": "^19.1.2",
+		"@types/react-dom": "^19.1.2",
+		"@vitejs/plugin-react": "^4.3.4",
+		"sass": "^1.86.3",
+		"typescript": "^5.8.2",
+		"vite": "^6.2.0"
+	},
+	"packageManager": "pnpm@9.15.0"
+}

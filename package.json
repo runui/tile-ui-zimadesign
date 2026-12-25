@@ -1,0 +1,39 @@
+{
+	"name": "tile-ui-zimadesign",
+	"version": "0.1.0",
+	"private": true,
+	"description": "Independent open-source ZimaDesign 2.0 theme, offline variable fonts, cross-framework icon set, and Figma design kit for Tile UI",
+	"license": "MIT",
+	"type": "module",
+	"scripts": {
+		"build": "pnpm --filter @tile-ui/theme-zimadesign build && pnpm --filter @tile-ui/theme-zimadesign-fonts build && pnpm --filter @tile-ui/theme-zimadesign-icons build",
+		"registry:build": "pnpm --filter @tile-ui/theme-zimadesign registry:build",
+		"docs:build": "node scripts/build-figma-assets.mjs",
+		"check:generated": "pnpm --filter @tile-ui/theme-zimadesign check:generated && node scripts/build-figma-assets.mjs --check",
+		"test:theme": "pnpm --filter @tile-ui/theme-zimadesign test",
+		"test:fonts": "pnpm --filter @tile-ui/theme-zimadesign-fonts test",
+		"test:icons": "pnpm --filter @tile-ui/theme-zimadesign-icons test",
+		"test:docs": "node --test test/docs-figma.test.mjs",
+		"test": "pnpm test:theme && pnpm test:fonts && pnpm test:icons && pnpm test:docs",
+		"test:browser": "node --test test/browser.test.mjs",
+		"example:dev": "pnpm --dir example dev",
+		"example:build": "pnpm --dir example build",
+		"lint": "oxlint -c .oxlintrc.json .",
+		"fmt": "oxfmt .",
+		"fmt:check": "oxfmt --check .",
+		"verify": "pnpm build && pnpm registry:build && pnpm docs:build && pnpm check:generated && pnpm test && pnpm example:build && pnpm test:browser && pnpm lint && pnpm fmt:check"
+	},
+	"devDependencies": {
+		"@tile-ui/styles": "^1.1.6",
+		"@vue/server-renderer": "^3.5.30",
+		"axe-core": "^4.10.3",
+		"oxfmt": "^0.44.0",
+		"oxlint": "^1.18.0",
+		"playwright": "^1.55.0",
+		"react": "^19.1.0",
+		"react-dom": "^19.1.0",
+		"sass": "^1.86.3",
+		"vue": "^3.5.30"
+	},
+	"packageManager": "pnpm@9.15.0"
+}

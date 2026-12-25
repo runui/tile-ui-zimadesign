@@ -1,0 +1,1535 @@
+{
+  "version": "1.0",
+  "generator": "@tile-ui/theme-zimadesign",
+  "collections": [
+    {
+      "name": "ZimaDesign / Semantic",
+      "modes": [
+        "Light",
+        "Dark"
+      ],
+      "variables": [
+        {
+          "name": "surface/canvas",
+          "type": "COLOR",
+          "cssVariable": "--tile-canvas",
+          "description": "Primary workspace canvas",
+          "valuesByMode": {
+            "Light": "#f5f5f5",
+            "Dark": "#191919"
+          },
+          "rgbaByMode": {
+            "Light": {
+              "r": 0.9607843137254902,
+              "g": 0.9607843137254902,
+              "b": 0.9607843137254902,
+              "a": 1
+            },
+            "Dark": {
+              "r": 0.09803921568627451,
+              "g": 0.09803921568627451,
+              "b": 0.09803921568627451,
+              "a": 1
+            }
+          }
+        },
+        {
+          "name": "surface/sidebar",
+          "type": "COLOR",
+          "cssVariable": "--tile-sidebar-surface",
+          "description": "208px navigation sidebar rail",
+          "valuesByMode": {
+            "Light": "#ebebeb",
+            "Dark": "#0e0e0e"
+          },
+          "rgbaByMode": {
+            "Light": {
+              "r": 0.9215686274509803,
+              "g": 0.9215686274509803,
+              "b": 0.9215686274509803,
+              "a": 1
+            },
+            "Dark": {
+              "r": 0.054901960784313725,
+              "g": 0.054901960784313725,
+              "b": 0.054901960784313725,
+              "a": 1
+            }
+          }
+        },
+        {
+          "name": "surface/recessed",
+          "type": "COLOR",
+          "cssVariable": "--tile-surface-recessed",
+          "description": "Muted / recessed track surface",
+          "valuesByMode": {
+            "Light": "#f2f2ef",
+            "Dark": "#181817"
+          },
+          "rgbaByMode": {
+            "Light": {
+              "r": 0.9490196078431372,
+              "g": 0.9490196078431372,
+              "b": 0.9372549019607843,
+              "a": 1
+            },
+            "Dark": {
+              "r": 0.09411764705882353,
+              "g": 0.09411764705882353,
+              "b": 0.09019607843137255,
+              "a": 1
+            }
+          }
+        },
+        {
+          "name": "surface/subtle",
+          "type": "COLOR",
+          "cssVariable": "--tile-surface-subtle",
+          "description": "Subtle secondary neutral hover surface",
+          "valuesByMode": {
+            "Light": "#fafafa",
+            "Dark": "#242422"
+          },
+          "rgbaByMode": {
+            "Light": {
+              "r": 0.9803921568627451,
+              "g": 0.9803921568627451,
+              "b": 0.9803921568627451,
+              "a": 1
+            },
+            "Dark": {
+              "r": 0.1411764705882353,
+              "g": 0.1411764705882353,
+              "b": 0.13333333333333333,
+              "a": 1
+            }
+          }
+        },
+        {
+          "name": "surface/card",
+          "type": "COLOR",
+          "cssVariable": "--tile-surface-base",
+          "description": "Base card and grouped settings surface",
+          "valuesByMode": {
+            "Light": "#ffffff",
+            "Dark": "#20201e"
+          },
+          "rgbaByMode": {
+            "Light": {
+              "r": 1,
+              "g": 1,
+              "b": 1,
+              "a": 1
+            },
+            "Dark": {
+              "r": 0.12549019607843137,
+              "g": 0.12549019607843137,
+              "b": 0.11764705882352941,
+              "a": 1
+            }
+          }
+        },
+        {
+          "name": "surface/overlay",
+          "type": "COLOR",
+          "cssVariable": "--tile-surface-elevated",
+          "description": "Floating popover, menu, and dialog surface",
+          "valuesByMode": {
+            "Light": "rgb(255 255 255 / 0.97)",
+            "Dark": "#252523"
+          },
+          "rgbaByMode": {
+            "Light": {
+              "r": 1,
+              "g": 1,
+              "b": 1,
+              "a": 0.97
+            },
+            "Dark": {
+              "r": 0.1450980392156863,
+              "g": 0.1450980392156863,
+              "b": 0.13725490196078433,
+              "a": 1
+            }
+          }
+        },
+        {
+          "name": "surface/selected",
+          "type": "COLOR",
+          "cssVariable": "--tile-selected-surface",
+          "description": "Active sidebar item and sliding tab capsule",
+          "valuesByMode": {
+            "Light": "#ffffff",
+            "Dark": "#2b2b28"
+          },
+          "rgbaByMode": {
+            "Light": {
+              "r": 1,
+              "g": 1,
+              "b": 1,
+              "a": 1
+            },
+            "Dark": {
+              "r": 0.16862745098039217,
+              "g": 0.16862745098039217,
+              "b": 0.1568627450980392,
+              "a": 1
+            }
+          }
+        },
+        {
+          "name": "text/primary",
+          "type": "COLOR",
+          "cssVariable": "--tile-text-default",
+          "description": "Primary UI ink",
+          "valuesByMode": {
+            "Light": "#191919",
+            "Dark": "#f2f2ef"
+          },
+          "rgbaByMode": {
+            "Light": {
+              "r": 0.09803921568627451,
+              "g": 0.09803921568627451,
+              "b": 0.09803921568627451,
+              "a": 1
+            },
+            "Dark": {
+              "r": 0.9490196078431372,
+              "g": 0.9490196078431372,
+              "b": 0.9372549019607843,
+              "a": 1
+            }
+          }
+        },
+        {
+          "name": "text/strong",
+          "type": "COLOR",
+          "cssVariable": "--tile-text-strong",
+          "description": "High-emphasis heading ink",
+          "valuesByMode": {
+            "Light": "#0a0a09",
+            "Dark": "#ffffff"
+          },
+          "rgbaByMode": {
+            "Light": {
+              "r": 0.0392156862745098,
+              "g": 0.0392156862745098,
+              "b": 0.03529411764705882,
+              "a": 1
+            },
+            "Dark": {
+              "r": 1,
+              "g": 1,
+              "b": 1,
+              "a": 1
+            }
+          }
+        },
+        {
+          "name": "text/secondary",
+          "type": "COLOR",
+          "cssVariable": "--tile-text-subtle",
+          "description": "Secondary metadata ink",
+          "valuesByMode": {
+            "Light": "#6b6b6b",
+            "Dark": "#aaa9a2"
+          },
+          "rgbaByMode": {
+            "Light": {
+              "r": 0.4196078431372549,
+              "g": 0.4196078431372549,
+              "b": 0.4196078431372549,
+              "a": 1
+            },
+            "Dark": {
+              "r": 0.6666666666666666,
+              "g": 0.6627450980392157,
+              "b": 0.6352941176470588,
+              "a": 1
+            }
+          }
+        },
+        {
+          "name": "text/sidebar-label",
+          "type": "COLOR",
+          "cssVariable": "--tile-text-sidebar-label",
+          "description": "Sidebar section label (AA calibrated on sidebar)",
+          "valuesByMode": {
+            "Light": "#63635d",
+            "Dark": "#aaa9a2"
+          },
+          "rgbaByMode": {
+            "Light": {
+              "r": 0.38823529411764707,
+              "g": 0.38823529411764707,
+              "b": 0.36470588235294116,
+              "a": 1
+            },
+            "Dark": {
+              "r": 0.6666666666666666,
+              "g": 0.6627450980392157,
+              "b": 0.6352941176470588,
+              "a": 1
+            }
+          }
+        },
+        {
+          "name": "text/tertiary",
+          "type": "COLOR",
+          "cssVariable": "--tile-text-placeholder",
+          "description": "Placeholder and tertiary ink",
+          "valuesByMode": {
+            "Light": "#9b9b9b",
+            "Dark": "#7c7c76"
+          },
+          "rgbaByMode": {
+            "Light": {
+              "r": 0.6078431372549019,
+              "g": 0.6078431372549019,
+              "b": 0.6078431372549019,
+              "a": 1
+            },
+            "Dark": {
+              "r": 0.48627450980392156,
+              "g": 0.48627450980392156,
+              "b": 0.4627450980392157,
+              "a": 1
+            }
+          }
+        },
+        {
+          "name": "border/divider",
+          "type": "COLOR",
+          "cssVariable": "--tile-hairline",
+          "description": "Hairline card border and row divider",
+          "valuesByMode": {
+            "Light": "rgb(0 0 0 / 0.06)",
+            "Dark": "rgb(255 255 255 / 0.07)"
+          },
+          "rgbaByMode": {
+            "Light": {
+              "r": 0,
+              "g": 0,
+              "b": 0,
+              "a": 0.06
+            },
+            "Dark": {
+              "r": 1,
+              "g": 1,
+              "b": 1,
+              "a": 0.07
+            }
+          }
+        },
+        {
+          "name": "border/overlay",
+          "type": "COLOR",
+          "cssVariable": "--tile-border-overlay",
+          "description": "Floating overlay panel border",
+          "valuesByMode": {
+            "Light": "rgb(0 0 0 / 0.08)",
+            "Dark": "rgb(255 255 255 / 0.1)"
+          },
+          "rgbaByMode": {
+            "Light": {
+              "r": 0,
+              "g": 0,
+              "b": 0,
+              "a": 0.08
+            },
+            "Dark": {
+              "r": 1,
+              "g": 1,
+              "b": 1,
+              "a": 0.1
+            }
+          }
+        },
+        {
+          "name": "border/control",
+          "type": "COLOR",
+          "cssVariable": "--tile-line",
+          "description": "Default input and control border",
+          "valuesByMode": {
+            "Light": "rgb(0 0 0 / 0.12)",
+            "Dark": "rgb(255 255 255 / 0.12)"
+          },
+          "rgbaByMode": {
+            "Light": {
+              "r": 0,
+              "g": 0,
+              "b": 0,
+              "a": 0.12
+            },
+            "Dark": {
+              "r": 1,
+              "g": 1,
+              "b": 1,
+              "a": 0.12
+            }
+          }
+        },
+        {
+          "name": "border/strong",
+          "type": "COLOR",
+          "cssVariable": "--tile-line-strong",
+          "description": "Strong outlined control border",
+          "valuesByMode": {
+            "Light": "rgb(0 0 0 / 0.22)",
+            "Dark": "rgb(255 255 255 / 0.22)"
+          },
+          "rgbaByMode": {
+            "Light": {
+              "r": 0,
+              "g": 0,
+              "b": 0,
+              "a": 0.22
+            },
+            "Dark": {
+              "r": 1,
+              "g": 1,
+              "b": 1,
+              "a": 0.22
+            }
+          }
+        },
+        {
+          "name": "brand/accent",
+          "type": "COLOR",
+          "cssVariable": "--tile-brand",
+          "description": "Signature Zima Blue emphasis",
+          "valuesByMode": {
+            "Light": "#0057ff",
+            "Dark": "#3378ff"
+          },
+          "rgbaByMode": {
+            "Light": {
+              "r": 0,
+              "g": 0.3411764705882353,
+              "b": 1,
+              "a": 1
+            },
+            "Dark": {
+              "r": 0.2,
+              "g": 0.47058823529411764,
+              "b": 1,
+              "a": 1
+            }
+          }
+        },
+        {
+          "name": "brand/fill",
+          "type": "COLOR",
+          "cssVariable": "--tile-brand-fill",
+          "description": "Filled primary button / badge background (AA calibrated)",
+          "valuesByMode": {
+            "Light": "#0057ff",
+            "Dark": "#2468f2"
+          },
+          "rgbaByMode": {
+            "Light": {
+              "r": 0,
+              "g": 0.3411764705882353,
+              "b": 1,
+              "a": 1
+            },
+            "Dark": {
+              "r": 0.1411764705882353,
+              "g": 0.40784313725490196,
+              "b": 0.9490196078431372,
+              "a": 1
+            }
+          }
+        },
+        {
+          "name": "brand/foreground",
+          "type": "COLOR",
+          "cssVariable": "--tile-badge-default-color",
+          "description": "Primary filled button and badge label ink",
+          "valuesByMode": {
+            "Light": "#ffffff",
+            "Dark": "#ffffff"
+          },
+          "rgbaByMode": {
+            "Light": {
+              "r": 1,
+              "g": 1,
+              "b": 1,
+              "a": 1
+            },
+            "Dark": {
+              "r": 1,
+              "g": 1,
+              "b": 1,
+              "a": 1
+            }
+          }
+        },
+        {
+          "name": "brand/hover",
+          "type": "COLOR",
+          "cssVariable": "--tile-brand-hover",
+          "description": "Primary hover fill",
+          "valuesByMode": {
+            "Light": "#0047db",
+            "Dark": "#3b7cff"
+          },
+          "rgbaByMode": {
+            "Light": {
+              "r": 0,
+              "g": 0.2784313725490196,
+              "b": 0.8588235294117647,
+              "a": 1
+            },
+            "Dark": {
+              "r": 0.23137254901960785,
+              "g": 0.48627450980392156,
+              "b": 1,
+              "a": 1
+            }
+          }
+        },
+        {
+          "name": "brand/active",
+          "type": "COLOR",
+          "cssVariable": "--tile-brand-active",
+          "description": "Primary pressed fill",
+          "valuesByMode": {
+            "Light": "#0039b8",
+            "Dark": "#1d58d8"
+          },
+          "rgbaByMode": {
+            "Light": {
+              "r": 0,
+              "g": 0.2235294117647059,
+              "b": 0.7215686274509804,
+              "a": 1
+            },
+            "Dark": {
+              "r": 0.11372549019607843,
+              "g": 0.34509803921568627,
+              "b": 0.8470588235294118,
+              "a": 1
+            }
+          }
+        },
+        {
+          "name": "brand/tint",
+          "type": "COLOR",
+          "cssVariable": "--tile-brand-tint",
+          "description": "Soft brand surface tint",
+          "valuesByMode": {
+            "Light": "rgb(0 87 255 / 0.1)",
+            "Dark": "rgb(51 120 255 / 0.17)"
+          },
+          "rgbaByMode": {
+            "Light": {
+              "r": 0,
+              "g": 0.3411764705882353,
+              "b": 1,
+              "a": 0.1
+            },
+            "Dark": {
+              "r": 0.2,
+              "g": 0.47058823529411764,
+              "b": 1,
+              "a": 0.17
+            }
+          }
+        },
+        {
+          "name": "brand/link",
+          "type": "COLOR",
+          "cssVariable": "--tile-text-link",
+          "description": "Accessible link text",
+          "valuesByMode": {
+            "Light": "#0047db",
+            "Dark": "#669fff"
+          },
+          "rgbaByMode": {
+            "Light": {
+              "r": 0,
+              "g": 0.2784313725490196,
+              "b": 0.8588235294117647,
+              "a": 1
+            },
+            "Dark": {
+              "r": 0.4,
+              "g": 0.6235294117647059,
+              "b": 1,
+              "a": 1
+            }
+          }
+        },
+        {
+          "name": "brand/focus-ring",
+          "type": "COLOR",
+          "cssVariable": "--tile-focus",
+          "description": "3px translucent focus ring halo",
+          "valuesByMode": {
+            "Light": "rgb(0 87 255 / 0.3)",
+            "Dark": "rgb(51 120 255 / 0.36)"
+          },
+          "rgbaByMode": {
+            "Light": {
+              "r": 0,
+              "g": 0.3411764705882353,
+              "b": 1,
+              "a": 0.3
+            },
+            "Dark": {
+              "r": 0.2,
+              "g": 0.47058823529411764,
+              "b": 1,
+              "a": 0.36
+            }
+          }
+        },
+        {
+          "name": "status/success",
+          "type": "COLOR",
+          "cssVariable": "--tile-success",
+          "description": "Success indicator",
+          "valuesByMode": {
+            "Light": "#22c55e",
+            "Dark": "#54c979"
+          },
+          "rgbaByMode": {
+            "Light": {
+              "r": 0.13333333333333333,
+              "g": 0.7725490196078432,
+              "b": 0.3686274509803922,
+              "a": 1
+            },
+            "Dark": {
+              "r": 0.32941176470588235,
+              "g": 0.788235294117647,
+              "b": 0.4745098039215686,
+              "a": 1
+            }
+          }
+        },
+        {
+          "name": "status/success-border",
+          "type": "COLOR",
+          "cssVariable": "--tile-success-border",
+          "description": "Success tinted surface border",
+          "valuesByMode": {
+            "Light": "rgb(31 157 85 / 0.3)",
+            "Dark": "rgb(84 201 121 / 0.32)"
+          },
+          "rgbaByMode": {
+            "Light": {
+              "r": 0.12156862745098039,
+              "g": 0.615686274509804,
+              "b": 0.3333333333333333,
+              "a": 0.3
+            },
+            "Dark": {
+              "r": 0.32941176470588235,
+              "g": 0.788235294117647,
+              "b": 0.4745098039215686,
+              "a": 0.32
+            }
+          }
+        },
+        {
+          "name": "status/success-tint",
+          "type": "COLOR",
+          "cssVariable": "--tile-success-tint",
+          "description": "Success soft surface",
+          "valuesByMode": {
+            "Light": "#edf8f0",
+            "Dark": "rgb(84 201 121 / 0.14)"
+          },
+          "rgbaByMode": {
+            "Light": {
+              "r": 0.9294117647058824,
+              "g": 0.9725490196078431,
+              "b": 0.9411764705882353,
+              "a": 1
+            },
+            "Dark": {
+              "r": 0.32941176470588235,
+              "g": 0.788235294117647,
+              "b": 0.4745098039215686,
+              "a": 0.14
+            }
+          }
+        },
+        {
+          "name": "status/success-text",
+          "type": "COLOR",
+          "cssVariable": "--tile-text-success",
+          "description": "Success accessible text",
+          "valuesByMode": {
+            "Light": "#176b3a",
+            "Dark": "#8fe3a8"
+          },
+          "rgbaByMode": {
+            "Light": {
+              "r": 0.09019607843137255,
+              "g": 0.4196078431372549,
+              "b": 0.22745098039215686,
+              "a": 1
+            },
+            "Dark": {
+              "r": 0.5607843137254902,
+              "g": 0.8901960784313725,
+              "b": 0.6588235294117647,
+              "a": 1
+            }
+          }
+        },
+        {
+          "name": "status/warning",
+          "type": "COLOR",
+          "cssVariable": "--tile-warning",
+          "description": "Warning indicator",
+          "valuesByMode": {
+            "Light": "#d99100",
+            "Dark": "#ffb224"
+          },
+          "rgbaByMode": {
+            "Light": {
+              "r": 0.8509803921568627,
+              "g": 0.5686274509803921,
+              "b": 0,
+              "a": 1
+            },
+            "Dark": {
+              "r": 1,
+              "g": 0.6980392156862745,
+              "b": 0.1411764705882353,
+              "a": 1
+            }
+          }
+        },
+        {
+          "name": "status/warning-border",
+          "type": "COLOR",
+          "cssVariable": "--tile-warning-border",
+          "description": "Warning tinted surface border",
+          "valuesByMode": {
+            "Light": "rgb(217 145 0 / 0.34)",
+            "Dark": "rgb(255 178 36 / 0.34)"
+          },
+          "rgbaByMode": {
+            "Light": {
+              "r": 0.8509803921568627,
+              "g": 0.5686274509803921,
+              "b": 0,
+              "a": 0.34
+            },
+            "Dark": {
+              "r": 1,
+              "g": 0.6980392156862745,
+              "b": 0.1411764705882353,
+              "a": 0.34
+            }
+          }
+        },
+        {
+          "name": "status/warning-tint",
+          "type": "COLOR",
+          "cssVariable": "--tile-warning-tint",
+          "description": "Warning soft surface",
+          "valuesByMode": {
+            "Light": "#fff7e2",
+            "Dark": "rgb(255 178 36 / 0.15)"
+          },
+          "rgbaByMode": {
+            "Light": {
+              "r": 1,
+              "g": 0.9686274509803922,
+              "b": 0.8862745098039215,
+              "a": 1
+            },
+            "Dark": {
+              "r": 1,
+              "g": 0.6980392156862745,
+              "b": 0.1411764705882353,
+              "a": 0.15
+            }
+          }
+        },
+        {
+          "name": "status/warning-text",
+          "type": "COLOR",
+          "cssVariable": "--tile-text-warning",
+          "description": "Warning accessible text",
+          "valuesByMode": {
+            "Light": "#765000",
+            "Dark": "#ffd077"
+          },
+          "rgbaByMode": {
+            "Light": {
+              "r": 0.4627450980392157,
+              "g": 0.3137254901960784,
+              "b": 0,
+              "a": 1
+            },
+            "Dark": {
+              "r": 1,
+              "g": 0.8156862745098039,
+              "b": 0.4666666666666667,
+              "a": 1
+            }
+          }
+        },
+        {
+          "name": "status/danger",
+          "type": "COLOR",
+          "cssVariable": "--tile-danger",
+          "description": "Danger border / chart indicator",
+          "valuesByMode": {
+            "Light": "#e25735",
+            "Dark": "#ff795d"
+          },
+          "rgbaByMode": {
+            "Light": {
+              "r": 0.8862745098039215,
+              "g": 0.3411764705882353,
+              "b": 0.20784313725490197,
+              "a": 1
+            },
+            "Dark": {
+              "r": 1,
+              "g": 0.4745098039215686,
+              "b": 0.36470588235294116,
+              "a": 1
+            }
+          }
+        },
+        {
+          "name": "status/danger-border",
+          "type": "COLOR",
+          "cssVariable": "--tile-danger-border",
+          "description": "Danger tinted surface border",
+          "valuesByMode": {
+            "Light": "rgb(226 87 53 / 0.3)",
+            "Dark": "rgb(255 121 93 / 0.32)"
+          },
+          "rgbaByMode": {
+            "Light": {
+              "r": 0.8862745098039215,
+              "g": 0.3411764705882353,
+              "b": 0.20784313725490197,
+              "a": 0.3
+            },
+            "Dark": {
+              "r": 1,
+              "g": 0.4745098039215686,
+              "b": 0.36470588235294116,
+              "a": 0.32
+            }
+          }
+        },
+        {
+          "name": "status/danger-fill",
+          "type": "COLOR",
+          "cssVariable": "--tile-danger-fill",
+          "description": "Filled destructive button / badge background",
+          "valuesByMode": {
+            "Light": "#d14322",
+            "Dark": "#ff795d"
+          },
+          "rgbaByMode": {
+            "Light": {
+              "r": 0.8196078431372549,
+              "g": 0.2627450980392157,
+              "b": 0.13333333333333333,
+              "a": 1
+            },
+            "Dark": {
+              "r": 1,
+              "g": 0.4745098039215686,
+              "b": 0.36470588235294116,
+              "a": 1
+            }
+          }
+        },
+        {
+          "name": "status/danger-foreground",
+          "type": "COLOR",
+          "cssVariable": "--tile-danger-foreground",
+          "description": "Destructive button label ink",
+          "valuesByMode": {
+            "Light": "#ffffff",
+            "Dark": "#121211"
+          },
+          "rgbaByMode": {
+            "Light": {
+              "r": 1,
+              "g": 1,
+              "b": 1,
+              "a": 1
+            },
+            "Dark": {
+              "r": 0.07058823529411765,
+              "g": 0.07058823529411765,
+              "b": 0.06666666666666667,
+              "a": 1
+            }
+          }
+        },
+        {
+          "name": "status/danger-tint",
+          "type": "COLOR",
+          "cssVariable": "--tile-danger-tint",
+          "description": "Danger soft surface",
+          "valuesByMode": {
+            "Light": "#fff1ec",
+            "Dark": "rgb(255 121 93 / 0.14)"
+          },
+          "rgbaByMode": {
+            "Light": {
+              "r": 1,
+              "g": 0.9450980392156862,
+              "b": 0.9254901960784314,
+              "a": 1
+            },
+            "Dark": {
+              "r": 1,
+              "g": 0.4745098039215686,
+              "b": 0.36470588235294116,
+              "a": 0.14
+            }
+          }
+        },
+        {
+          "name": "status/danger-text",
+          "type": "COLOR",
+          "cssVariable": "--tile-text-danger",
+          "description": "Danger accessible text",
+          "valuesByMode": {
+            "Light": "#a13923",
+            "Dark": "#ff9e8a"
+          },
+          "rgbaByMode": {
+            "Light": {
+              "r": 0.6313725490196078,
+              "g": 0.2235294117647059,
+              "b": 0.13725490196078433,
+              "a": 1
+            },
+            "Dark": {
+              "r": 1,
+              "g": 0.6196078431372549,
+              "b": 0.5411764705882353,
+              "a": 1
+            }
+          }
+        },
+        {
+          "name": "status/info",
+          "type": "COLOR",
+          "cssVariable": "--tile-info",
+          "description": "Info indicator",
+          "valuesByMode": {
+            "Light": "#0057ff",
+            "Dark": "#3378ff"
+          },
+          "rgbaByMode": {
+            "Light": {
+              "r": 0,
+              "g": 0.3411764705882353,
+              "b": 1,
+              "a": 1
+            },
+            "Dark": {
+              "r": 0.2,
+              "g": 0.47058823529411764,
+              "b": 1,
+              "a": 1
+            }
+          }
+        },
+        {
+          "name": "status/info-border",
+          "type": "COLOR",
+          "cssVariable": "--tile-info-border",
+          "description": "Info tinted surface border",
+          "valuesByMode": {
+            "Light": "rgb(0 87 255 / 0.24)",
+            "Dark": "rgb(51 120 255 / 0.3)"
+          },
+          "rgbaByMode": {
+            "Light": {
+              "r": 0,
+              "g": 0.3411764705882353,
+              "b": 1,
+              "a": 0.24
+            },
+            "Dark": {
+              "r": 0.2,
+              "g": 0.47058823529411764,
+              "b": 1,
+              "a": 0.3
+            }
+          }
+        },
+        {
+          "name": "status/info-tint",
+          "type": "COLOR",
+          "cssVariable": "--tile-info-tint",
+          "description": "Info soft surface",
+          "valuesByMode": {
+            "Light": "#ebf3ff",
+            "Dark": "rgb(51 120 255 / 0.14)"
+          },
+          "rgbaByMode": {
+            "Light": {
+              "r": 0.9215686274509803,
+              "g": 0.9529411764705882,
+              "b": 1,
+              "a": 1
+            },
+            "Dark": {
+              "r": 0.2,
+              "g": 0.47058823529411764,
+              "b": 1,
+              "a": 0.14
+            }
+          }
+        },
+        {
+          "name": "status/info-text",
+          "type": "COLOR",
+          "cssVariable": "--tile-text-info",
+          "description": "Info accessible text",
+          "valuesByMode": {
+            "Light": "#0047bd",
+            "Dark": "#99c1ff"
+          },
+          "rgbaByMode": {
+            "Light": {
+              "r": 0,
+              "g": 0.2784313725490196,
+              "b": 0.7411764705882353,
+              "a": 1
+            },
+            "Dark": {
+              "r": 0.6,
+              "g": 0.7568627450980392,
+              "b": 1,
+              "a": 1
+            }
+          }
+        },
+        {
+          "name": "chart/series-1",
+          "type": "COLOR",
+          "cssVariable": "--chart-1",
+          "description": "Primary telemetry series (Zima Blue)",
+          "valuesByMode": {
+            "Light": "#0057ff",
+            "Dark": "#3378ff"
+          },
+          "rgbaByMode": {
+            "Light": {
+              "r": 0,
+              "g": 0.3411764705882353,
+              "b": 1,
+              "a": 1
+            },
+            "Dark": {
+              "r": 0.2,
+              "g": 0.47058823529411764,
+              "b": 1,
+              "a": 1
+            }
+          }
+        },
+        {
+          "name": "chart/series-2",
+          "type": "COLOR",
+          "cssVariable": "--chart-2",
+          "description": "Secondary telemetry series (Emerald)",
+          "valuesByMode": {
+            "Light": "#22c55e",
+            "Dark": "#54c979"
+          },
+          "rgbaByMode": {
+            "Light": {
+              "r": 0.13333333333333333,
+              "g": 0.7725490196078432,
+              "b": 0.3686274509803922,
+              "a": 1
+            },
+            "Dark": {
+              "r": 0.32941176470588235,
+              "g": 0.788235294117647,
+              "b": 0.4745098039215686,
+              "a": 1
+            }
+          }
+        },
+        {
+          "name": "chart/series-3",
+          "type": "COLOR",
+          "cssVariable": "--chart-3",
+          "description": "Tertiary telemetry series (Amber)",
+          "valuesByMode": {
+            "Light": "#d99100",
+            "Dark": "#ffb224"
+          },
+          "rgbaByMode": {
+            "Light": {
+              "r": 0.8509803921568627,
+              "g": 0.5686274509803921,
+              "b": 0,
+              "a": 1
+            },
+            "Dark": {
+              "r": 1,
+              "g": 0.6980392156862745,
+              "b": 0.1411764705882353,
+              "a": 1
+            }
+          }
+        },
+        {
+          "name": "chart/series-4",
+          "type": "COLOR",
+          "cssVariable": "--chart-4",
+          "description": "Quaternary telemetry series (Violet)",
+          "valuesByMode": {
+            "Light": "#7c3aed",
+            "Dark": "#a78bfa"
+          },
+          "rgbaByMode": {
+            "Light": {
+              "r": 0.48627450980392156,
+              "g": 0.22745098039215686,
+              "b": 0.9294117647058824,
+              "a": 1
+            },
+            "Dark": {
+              "r": 0.6549019607843137,
+              "g": 0.5450980392156862,
+              "b": 0.9803921568627451,
+              "a": 1
+            }
+          }
+        },
+        {
+          "name": "chart/series-5",
+          "type": "COLOR",
+          "cssVariable": "--chart-5",
+          "description": "Alert telemetry series (Coral)",
+          "valuesByMode": {
+            "Light": "#e25735",
+            "Dark": "#ff795d"
+          },
+          "rgbaByMode": {
+            "Light": {
+              "r": 0.8862745098039215,
+              "g": 0.3411764705882353,
+              "b": 0.20784313725490197,
+              "a": 1
+            },
+            "Dark": {
+              "r": 1,
+              "g": 0.4745098039215686,
+              "b": 0.36470588235294116,
+              "a": 1
+            }
+          }
+        },
+        {
+          "name": "overlay/scrim",
+          "type": "COLOR",
+          "cssVariable": "--tile-overlay",
+          "description": "Modal backdrop scrim",
+          "valuesByMode": {
+            "Light": "rgb(10 10 9 / 0.42)",
+            "Dark": "rgb(0 0 0 / 0.62)"
+          },
+          "rgbaByMode": {
+            "Light": {
+              "r": 0.0392156862745098,
+              "g": 0.0392156862745098,
+              "b": 0.03529411764705882,
+              "a": 0.42
+            },
+            "Dark": {
+              "r": 0,
+              "g": 0,
+              "b": 0,
+              "a": 0.62
+            }
+          }
+        },
+        {
+          "name": "overlay/tooltip-bg",
+          "type": "COLOR",
+          "cssVariable": "--tile-tooltip-background",
+          "description": "Floating inverted tooltip background",
+          "valuesByMode": {
+            "Light": "rgb(25 25 25 / 0.94)",
+            "Dark": "#2e2e2b"
+          },
+          "rgbaByMode": {
+            "Light": {
+              "r": 0.09803921568627451,
+              "g": 0.09803921568627451,
+              "b": 0.09803921568627451,
+              "a": 0.94
+            },
+            "Dark": {
+              "r": 0.1803921568627451,
+              "g": 0.1803921568627451,
+              "b": 0.16862745098039217,
+              "a": 1
+            }
+          }
+        },
+        {
+          "name": "overlay/tooltip-fg",
+          "type": "COLOR",
+          "cssVariable": "--tile-tooltip-color",
+          "description": "Floating tooltip foreground ink",
+          "valuesByMode": {
+            "Light": "#ffffff",
+            "Dark": "#f2f2ef"
+          },
+          "rgbaByMode": {
+            "Light": {
+              "r": 1,
+              "g": 1,
+              "b": 1,
+              "a": 1
+            },
+            "Dark": {
+              "r": 0.9490196078431372,
+              "g": 0.9490196078431372,
+              "b": 0.9372549019607843,
+              "a": 1
+            }
+          }
+        },
+        {
+          "name": "control/secondary-bg",
+          "type": "COLOR",
+          "cssVariable": "--tile-button-secondary-background",
+          "description": "Secondary button and neutral badge fill",
+          "valuesByMode": {
+            "Light": "rgb(51 51 51 / 0.055)",
+            "Dark": "rgb(255 255 255 / 0.07)"
+          },
+          "rgbaByMode": {
+            "Light": {
+              "r": 0.2,
+              "g": 0.2,
+              "b": 0.2,
+              "a": 0.055
+            },
+            "Dark": {
+              "r": 1,
+              "g": 1,
+              "b": 1,
+              "a": 0.07
+            }
+          }
+        },
+        {
+          "name": "control/switch-track",
+          "type": "COLOR",
+          "cssVariable": "--tile-switch-background",
+          "description": "Unchecked switch track background",
+          "valuesByMode": {
+            "Light": "rgb(0 0 0 / 0.16)",
+            "Dark": "rgb(255 255 255 / 0.18)"
+          },
+          "rgbaByMode": {
+            "Light": {
+              "r": 0,
+              "g": 0,
+              "b": 0,
+              "a": 0.16
+            },
+            "Dark": {
+              "r": 1,
+              "g": 1,
+              "b": 1,
+              "a": 0.18
+            }
+          }
+        },
+        {
+          "name": "control/switch-thumb",
+          "type": "COLOR",
+          "cssVariable": "--tile-switch-thumb-background",
+          "description": "Switch and slider thumb surface",
+          "valuesByMode": {
+            "Light": "#ffffff",
+            "Dark": "#f2f2ef"
+          },
+          "rgbaByMode": {
+            "Light": {
+              "r": 1,
+              "g": 1,
+              "b": 1,
+              "a": 1
+            },
+            "Dark": {
+              "r": 0.9490196078431372,
+              "g": 0.9490196078431372,
+              "b": 0.9372549019607843,
+              "a": 1
+            }
+          }
+        },
+        {
+          "name": "control/tabs-track",
+          "type": "COLOR",
+          "cssVariable": "--tile-tabs-list-background",
+          "description": "Segmented tabs pill track background",
+          "valuesByMode": {
+            "Light": "rgb(0 0 0 / 0.065)",
+            "Dark": "rgb(255 255 255 / 0.07)"
+          },
+          "rgbaByMode": {
+            "Light": {
+              "r": 0,
+              "g": 0,
+              "b": 0,
+              "a": 0.065
+            },
+            "Dark": {
+              "r": 1,
+              "g": 1,
+              "b": 1,
+              "a": 0.07
+            }
+          }
+        },
+        {
+          "name": "control/track",
+          "type": "COLOR",
+          "cssVariable": "--tile-fill",
+          "description": "Progress and slider recessed track fill",
+          "valuesByMode": {
+            "Light": "rgb(0 0 0 / 0.06)",
+            "Dark": "rgb(255 255 255 / 0.07)"
+          },
+          "rgbaByMode": {
+            "Light": {
+              "r": 0,
+              "g": 0,
+              "b": 0,
+              "a": 0.06
+            },
+            "Dark": {
+              "r": 1,
+              "g": 1,
+              "b": 1,
+              "a": 0.07
+            }
+          }
+        },
+        {
+          "name": "control/tint",
+          "type": "COLOR",
+          "cssVariable": "--tile-tint",
+          "description": "Interactive hover and active menu item highlight",
+          "valuesByMode": {
+            "Light": "rgb(0 0 0 / 0.05)",
+            "Dark": "rgb(255 255 255 / 0.06)"
+          },
+          "rgbaByMode": {
+            "Light": {
+              "r": 0,
+              "g": 0,
+              "b": 0,
+              "a": 0.05
+            },
+            "Dark": {
+              "r": 1,
+              "g": 1,
+              "b": 1,
+              "a": 0.06
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "ZimaDesign / Geometry",
+      "modes": [
+        "Default"
+      ],
+      "variables": [
+        {
+          "name": "radius/xs",
+          "type": "FLOAT",
+          "description": "Kbd and micro chips",
+          "valuesByMode": {
+            "Default": 4
+          }
+        },
+        {
+          "name": "radius/sm",
+          "type": "FLOAT",
+          "description": "Sidebar items, menu items, tooltips, sm inputs",
+          "valuesByMode": {
+            "Default": 8
+          }
+        },
+        {
+          "name": "radius/control",
+          "type": "FLOAT",
+          "description": "Default inputs, textareas, select triggers (--radius)",
+          "valuesByMode": {
+            "Default": 10
+          }
+        },
+        {
+          "name": "radius/md",
+          "type": "FLOAT",
+          "description": "Attachments, items, large inputs",
+          "valuesByMode": {
+            "Default": 12
+          }
+        },
+        {
+          "name": "radius/panel",
+          "type": "FLOAT",
+          "description": "Popovers, dropdown menus, alerts, toasts",
+          "valuesByMode": {
+            "Default": 14
+          }
+        },
+        {
+          "name": "radius/card",
+          "type": "FLOAT",
+          "description": "Cards, empty states, floating sidebars",
+          "valuesByMode": {
+            "Default": 16
+          }
+        },
+        {
+          "name": "radius/dialog",
+          "type": "FLOAT",
+          "description": "Dialogs and alert dialogs (Figma Radius/Containers/xl)",
+          "valuesByMode": {
+            "Default": 20
+          }
+        },
+        {
+          "name": "radius/pill",
+          "type": "FLOAT",
+          "description": "Buttons, badges, switches, progress, segmented tabs (Figma Radius/Containers/Full)",
+          "valuesByMode": {
+            "Default": 9999
+          }
+        },
+        {
+          "name": "spacing/1",
+          "type": "FLOAT",
+          "description": "Tight gap",
+          "valuesByMode": {
+            "Default": 4
+          }
+        },
+        {
+          "name": "spacing/1_5",
+          "type": "FLOAT",
+          "description": "Figma Spacing/1_5",
+          "valuesByMode": {
+            "Default": 6
+          }
+        },
+        {
+          "name": "spacing/2",
+          "type": "FLOAT",
+          "description": "Figma Spacing/2",
+          "valuesByMode": {
+            "Default": 8
+          }
+        },
+        {
+          "name": "spacing/3",
+          "type": "FLOAT",
+          "description": "Control inline padding",
+          "valuesByMode": {
+            "Default": 12
+          }
+        },
+        {
+          "name": "spacing/4",
+          "type": "FLOAT",
+          "description": "Card inner padding",
+          "valuesByMode": {
+            "Default": 16
+          }
+        },
+        {
+          "name": "spacing/6",
+          "type": "FLOAT",
+          "description": "Section padding & dialog padding",
+          "valuesByMode": {
+            "Default": 24
+          }
+        },
+        {
+          "name": "spacing/14",
+          "type": "FLOAT",
+          "description": "Figma Settings single-line row height",
+          "valuesByMode": {
+            "Default": 56
+          }
+        },
+        {
+          "name": "spacing/16",
+          "type": "FLOAT",
+          "description": "Figma Window header height",
+          "valuesByMode": {
+            "Default": 64
+          }
+        },
+        {
+          "name": "spacing/52",
+          "type": "FLOAT",
+          "description": "Figma Settings sidebar width",
+          "valuesByMode": {
+            "Default": 208
+          }
+        },
+        {
+          "name": "height/xs",
+          "type": "FLOAT",
+          "description": "Figma compact inline button / input / segmented control",
+          "valuesByMode": {
+            "Default": 24
+          }
+        },
+        {
+          "name": "height/sm",
+          "type": "FLOAT",
+          "description": "Figma Buttons/M, Drop down, sidebar item",
+          "valuesByMode": {
+            "Default": 32
+          }
+        },
+        {
+          "name": "height/default",
+          "type": "FLOAT",
+          "description": "Standard form button / input / select",
+          "valuesByMode": {
+            "Default": 36
+          }
+        },
+        {
+          "name": "height/lg",
+          "type": "FLOAT",
+          "description": "Prominent CTA / floating capsule button",
+          "valuesByMode": {
+            "Default": 40
+          }
+        }
+      ]
+    }
+  ]
+}

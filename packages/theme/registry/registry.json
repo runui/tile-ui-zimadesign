@@ -1,0 +1,43 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "tile-ui-zimadesign",
+  "homepage": "https://github.com/zmide/tile-ui-zimadesign",
+  "items": [
+    {
+      "name": "theme-zimadesign",
+      "type": "registry:theme",
+      "title": "ZimaDesign 2.0 Theme",
+      "description": "Optional ZimaDesign 2.0 light and dark theme for Tile UI. Import styles/themes/zimadesign.scss explicitly to opt in.",
+      "registryDependencies": [
+        "@tile-ui/styles"
+      ],
+      "files": [
+        {
+          "path": "packages/theme/scss/theme.scss",
+          "type": "registry:file",
+          "target": "styles/themes/zimadesign.scss"
+        },
+        {
+          "path": "packages/theme/scss/zimadesign/_shared.scss",
+          "type": "registry:file",
+          "target": "styles/themes/zimadesign/_shared.scss"
+        },
+        {
+          "path": "packages/theme/scss/zimadesign/_light.scss",
+          "type": "registry:file",
+          "target": "styles/themes/zimadesign/_light.scss"
+        },
+        {
+          "path": "packages/theme/scss/zimadesign/_dark.scss",
+          "type": "registry:file",
+          "target": "styles/themes/zimadesign/_dark.scss"
+        },
+        {
+          "path": "packages/theme/LICENSE",
+          "type": "registry:file",
+          "target": "styles/themes/zimadesign/LICENSE"
+        }
+      ]
+    }
+  ]
+}

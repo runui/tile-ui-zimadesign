@@ -1,0 +1,30 @@
+{
+	"$schema": "./node_modules/oxfmt/configuration_schema.json",
+	"semi": true,
+	"useTabs": true,
+	"tabWidth": 4,
+	"bracketSpacing": true,
+	"singleQuote": true,
+	"printWidth": 180,
+	"proseWrap": "never",
+	"trailingComma": "all",
+	"arrowParens": "always",
+	"bracketSameLine": true,
+	"ignorePatterns": [
+		"node_modules/**",
+		"packages/theme/dist/**",
+		"packages/theme/registry/**",
+		"packages/fonts/dist/**",
+		"packages/fonts/scss/fonts.scss",
+		"packages/icons/dist/**",
+		"packages/icons/svg/**",
+		"docs/tokens/**",
+		"docs/figma/variables/**",
+		"docs/figma/sheets/**",
+		"docs/figma/plugin/**",
+		"example/dist/**",
+		"example/node_modules/**",
+		"example/pnpm-lock.yaml",
+		"pnpm-lock.yaml"
+	]
+}

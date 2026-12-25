@@ -1,0 +1,208 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1120" viewBox="0 0 1440 1120">
+	<rect width="1440" height="1120" fill="#ffffff" />
+	<g id="Header">
+		<text x="24" y="42" font-family="Space Grotesk, Inter, sans-serif" font-size="24" font-weight="600" fill="#191919">@tile-ui/theme-zimadesign — 01 Foundations</text>
+		<text x="24" y="64" font-family="Inter, sans-serif" font-size="13" fill="#6b6b6b">ZimaOS 2.0 / Zima Design System 3.0 · Offline Componentized Foundations Sheet</text>
+	</g>
+	<g id="Foundations/light-palette">
+			<rect x="20" y="84" width="1400" height="328" rx="20" fill="#f5f5f5" stroke="rgba(0,0,0,0.1)" />
+			<text x="40" y="122" font-family="Space Grotesk, Inter, sans-serif" font-size="18" font-weight="600" fill="#191919">Color System — Light Mode</text>
+			<g id="swatch/light/tile-canvas">
+					<rect x="40" y="148" width="204" height="104" rx="14" fill="#ffffff" stroke="rgba(0,0,0,0.1)" />
+					<rect x="52" y="160" width="180" height="44" rx="10" fill="#f5f5f5" stroke="rgba(0,0,0,0.1)" />
+					<text x="52" y="222" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#191919">Canvas</text>
+					<text x="52" y="240" font-family="JetBrains Mono, monospace" font-size="11" fill="#6b6b6b">#f5f5f5</text>
+				</g>
+<g id="swatch/light/tile-sidebar-surface">
+					<rect x="264" y="148" width="204" height="104" rx="14" fill="#ffffff" stroke="rgba(0,0,0,0.1)" />
+					<rect x="276" y="160" width="180" height="44" rx="10" fill="#ebebeb" stroke="rgba(0,0,0,0.1)" />
+					<text x="276" y="222" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#191919">Sidebar</text>
+					<text x="276" y="240" font-family="JetBrains Mono, monospace" font-size="11" fill="#6b6b6b">#ebebeb</text>
+				</g>
+<g id="swatch/light/tile-surface-base">
+					<rect x="488" y="148" width="204" height="104" rx="14" fill="#ffffff" stroke="rgba(0,0,0,0.1)" />
+					<rect x="500" y="160" width="180" height="44" rx="10" fill="#ffffff" stroke="rgba(0,0,0,0.1)" />
+					<text x="500" y="222" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#191919">Card</text>
+					<text x="500" y="240" font-family="JetBrains Mono, monospace" font-size="11" fill="#6b6b6b">#ffffff</text>
+				</g>
+<g id="swatch/light/tile-surface-recessed">
+					<rect x="712" y="148" width="204" height="104" rx="14" fill="#ffffff" stroke="rgba(0,0,0,0.1)" />
+					<rect x="724" y="160" width="180" height="44" rx="10" fill="#f2f2ef" stroke="rgba(0,0,0,0.1)" />
+					<text x="724" y="222" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#191919">Recessed</text>
+					<text x="724" y="240" font-family="JetBrains Mono, monospace" font-size="11" fill="#6b6b6b">#f2f2ef</text>
+				</g>
+<g id="swatch/light/tile-brand">
+					<rect x="936" y="148" width="204" height="104" rx="14" fill="#ffffff" stroke="rgba(0,0,0,0.1)" />
+					<rect x="948" y="160" width="180" height="44" rx="10" fill="#0057ff" stroke="rgba(0,0,0,0.1)" />
+					<text x="948" y="222" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#191919">Brand</text>
+					<text x="948" y="240" font-family="JetBrains Mono, monospace" font-size="11" fill="#6b6b6b">#0057ff</text>
+				</g>
+<g id="swatch/light/tile-brand-fill">
+					<rect x="1160" y="148" width="204" height="104" rx="14" fill="#ffffff" stroke="rgba(0,0,0,0.1)" />
+					<rect x="1172" y="160" width="180" height="44" rx="10" fill="#0057ff" stroke="rgba(0,0,0,0.1)" />
+					<text x="1172" y="222" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#191919">Brand Fill</text>
+					<text x="1172" y="240" font-family="JetBrains Mono, monospace" font-size="11" fill="#6b6b6b">#0057ff</text>
+				</g>
+<g id="swatch/light/tile-success">
+					<rect x="40" y="272" width="204" height="104" rx="14" fill="#ffffff" stroke="rgba(0,0,0,0.1)" />
+					<rect x="52" y="284" width="180" height="44" rx="10" fill="#22c55e" stroke="rgba(0,0,0,0.1)" />
+					<text x="52" y="346" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#191919">Success</text>
+					<text x="52" y="364" font-family="JetBrains Mono, monospace" font-size="11" fill="#6b6b6b">#22c55e</text>
+				</g>
+<g id="swatch/light/tile-warning">
+					<rect x="264" y="272" width="204" height="104" rx="14" fill="#ffffff" stroke="rgba(0,0,0,0.1)" />
+					<rect x="276" y="284" width="180" height="44" rx="10" fill="#d99100" stroke="rgba(0,0,0,0.1)" />
+					<text x="276" y="346" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#191919">Warning</text>
+					<text x="276" y="364" font-family="JetBrains Mono, monospace" font-size="11" fill="#6b6b6b">#d99100</text>
+				</g>
+<g id="swatch/light/tile-danger-fill">
+					<rect x="488" y="272" width="204" height="104" rx="14" fill="#ffffff" stroke="rgba(0,0,0,0.1)" />
+					<rect x="500" y="284" width="180" height="44" rx="10" fill="#d14322" stroke="rgba(0,0,0,0.1)" />
+					<text x="500" y="346" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#191919">Danger</text>
+					<text x="500" y="364" font-family="JetBrains Mono, monospace" font-size="11" fill="#6b6b6b">#d14322</text>
+				</g>
+<g id="swatch/light/tile-text-default">
+					<rect x="712" y="272" width="204" height="104" rx="14" fill="#ffffff" stroke="rgba(0,0,0,0.1)" />
+					<rect x="724" y="284" width="180" height="44" rx="10" fill="#191919" stroke="rgba(0,0,0,0.1)" />
+					<text x="724" y="346" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#191919">Text Primary</text>
+					<text x="724" y="364" font-family="JetBrains Mono, monospace" font-size="11" fill="#6b6b6b">#191919</text>
+				</g>
+<g id="swatch/light/tile-text-subtle">
+					<rect x="936" y="272" width="204" height="104" rx="14" fill="#ffffff" stroke="rgba(0,0,0,0.1)" />
+					<rect x="948" y="284" width="180" height="44" rx="10" fill="#6b6b6b" stroke="rgba(0,0,0,0.1)" />
+					<text x="948" y="346" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#191919">Text Subtle</text>
+					<text x="948" y="364" font-family="JetBrains Mono, monospace" font-size="11" fill="#6b6b6b">#6b6b6b</text>
+				</g>
+<g id="swatch/light/chart-4">
+					<rect x="1160" y="272" width="204" height="104" rx="14" fill="#ffffff" stroke="rgba(0,0,0,0.1)" />
+					<rect x="1172" y="284" width="180" height="44" rx="10" fill="#7c3aed" stroke="rgba(0,0,0,0.1)" />
+					<text x="1172" y="346" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#191919">Chart Violet</text>
+					<text x="1172" y="364" font-family="JetBrains Mono, monospace" font-size="11" fill="#6b6b6b">#7c3aed</text>
+				</g>
+		</g>
+	<g id="Foundations/dark-palette">
+			<rect x="20" y="432" width="1400" height="328" rx="20" fill="#191919" stroke="rgba(255,255,255,0.12)" />
+			<text x="40" y="470" font-family="Space Grotesk, Inter, sans-serif" font-size="18" font-weight="600" fill="#f2f2ef">Color System — Dark Mode</text>
+			<g id="swatch/dark/tile-canvas">
+					<rect x="40" y="496" width="204" height="104" rx="14" fill="#20201e" stroke="rgba(255,255,255,0.12)" />
+					<rect x="52" y="508" width="180" height="44" rx="10" fill="#191919" stroke="rgba(255,255,255,0.12)" />
+					<text x="52" y="570" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#f2f2ef">Canvas</text>
+					<text x="52" y="588" font-family="JetBrains Mono, monospace" font-size="11" fill="#aaa9a2">#191919</text>
+				</g>
+<g id="swatch/dark/tile-sidebar-surface">
+					<rect x="264" y="496" width="204" height="104" rx="14" fill="#20201e" stroke="rgba(255,255,255,0.12)" />
+					<rect x="276" y="508" width="180" height="44" rx="10" fill="#0e0e0e" stroke="rgba(255,255,255,0.12)" />
+					<text x="276" y="570" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#f2f2ef">Sidebar</text>
+					<text x="276" y="588" font-family="JetBrains Mono, monospace" font-size="11" fill="#aaa9a2">#0e0e0e</text>
+				</g>
+<g id="swatch/dark/tile-surface-base">
+					<rect x="488" y="496" width="204" height="104" rx="14" fill="#20201e" stroke="rgba(255,255,255,0.12)" />
+					<rect x="500" y="508" width="180" height="44" rx="10" fill="#20201e" stroke="rgba(255,255,255,0.12)" />
+					<text x="500" y="570" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#f2f2ef">Card</text>
+					<text x="500" y="588" font-family="JetBrains Mono, monospace" font-size="11" fill="#aaa9a2">#20201e</text>
+				</g>
+<g id="swatch/dark/tile-surface-recessed">
+					<rect x="712" y="496" width="204" height="104" rx="14" fill="#20201e" stroke="rgba(255,255,255,0.12)" />
+					<rect x="724" y="508" width="180" height="44" rx="10" fill="#181817" stroke="rgba(255,255,255,0.12)" />
+					<text x="724" y="570" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#f2f2ef">Recessed</text>
+					<text x="724" y="588" font-family="JetBrains Mono, monospace" font-size="11" fill="#aaa9a2">#181817</text>
+				</g>
+<g id="swatch/dark/tile-brand">
+					<rect x="936" y="496" width="204" height="104" rx="14" fill="#20201e" stroke="rgba(255,255,255,0.12)" />
+					<rect x="948" y="508" width="180" height="44" rx="10" fill="#3378ff" stroke="rgba(255,255,255,0.12)" />
+					<text x="948" y="570" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#f2f2ef">Brand</text>
+					<text x="948" y="588" font-family="JetBrains Mono, monospace" font-size="11" fill="#aaa9a2">#3378ff</text>
+				</g>
+<g id="swatch/dark/tile-brand-fill">
+					<rect x="1160" y="496" width="204" height="104" rx="14" fill="#20201e" stroke="rgba(255,255,255,0.12)" />
+					<rect x="1172" y="508" width="180" height="44" rx="10" fill="#2468f2" stroke="rgba(255,255,255,0.12)" />
+					<text x="1172" y="570" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#f2f2ef">Brand Fill</text>
+					<text x="1172" y="588" font-family="JetBrains Mono, monospace" font-size="11" fill="#aaa9a2">#2468f2</text>
+				</g>
+<g id="swatch/dark/tile-success">
+					<rect x="40" y="620" width="204" height="104" rx="14" fill="#20201e" stroke="rgba(255,255,255,0.12)" />
+					<rect x="52" y="632" width="180" height="44" rx="10" fill="#54c979" stroke="rgba(255,255,255,0.12)" />
+					<text x="52" y="694" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#f2f2ef">Success</text>
+					<text x="52" y="712" font-family="JetBrains Mono, monospace" font-size="11" fill="#aaa9a2">#54c979</text>
+				</g>
+<g id="swatch/dark/tile-warning">
+					<rect x="264" y="620" width="204" height="104" rx="14" fill="#20201e" stroke="rgba(255,255,255,0.12)" />
+					<rect x="276" y="632" width="180" height="44" rx="10" fill="#ffb224" stroke="rgba(255,255,255,0.12)" />
+					<text x="276" y="694" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#f2f2ef">Warning</text>
+					<text x="276" y="712" font-family="JetBrains Mono, monospace" font-size="11" fill="#aaa9a2">#ffb224</text>
+				</g>
+<g id="swatch/dark/tile-danger-fill">
+					<rect x="488" y="620" width="204" height="104" rx="14" fill="#20201e" stroke="rgba(255,255,255,0.12)" />
+					<rect x="500" y="632" width="180" height="44" rx="10" fill="#ff795d" stroke="rgba(255,255,255,0.12)" />
+					<text x="500" y="694" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#f2f2ef">Danger</text>
+					<text x="500" y="712" font-family="JetBrains Mono, monospace" font-size="11" fill="#aaa9a2">#ff795d</text>
+				</g>
+<g id="swatch/dark/tile-text-default">
+					<rect x="712" y="620" width="204" height="104" rx="14" fill="#20201e" stroke="rgba(255,255,255,0.12)" />
+					<rect x="724" y="632" width="180" height="44" rx="10" fill="#f2f2ef" stroke="rgba(255,255,255,0.12)" />
+					<text x="724" y="694" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#f2f2ef">Text Primary</text>
+					<text x="724" y="712" font-family="JetBrains Mono, monospace" font-size="11" fill="#aaa9a2">#f2f2ef</text>
+				</g>
+<g id="swatch/dark/tile-text-subtle">
+					<rect x="936" y="620" width="204" height="104" rx="14" fill="#20201e" stroke="rgba(255,255,255,0.12)" />
+					<rect x="948" y="632" width="180" height="44" rx="10" fill="#aaa9a2" stroke="rgba(255,255,255,0.12)" />
+					<text x="948" y="694" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#f2f2ef">Text Subtle</text>
+					<text x="948" y="712" font-family="JetBrains Mono, monospace" font-size="11" fill="#aaa9a2">#aaa9a2</text>
+				</g>
+<g id="swatch/dark/chart-4">
+					<rect x="1160" y="620" width="204" height="104" rx="14" fill="#20201e" stroke="rgba(255,255,255,0.12)" />
+					<rect x="1172" y="632" width="180" height="44" rx="10" fill="#a78bfa" stroke="rgba(255,255,255,0.12)" />
+					<text x="1172" y="694" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#f2f2ef">Chart Violet</text>
+					<text x="1172" y="712" font-family="JetBrains Mono, monospace" font-size="11" fill="#aaa9a2">#a78bfa</text>
+				</g>
+		</g>
+	<g id="Foundations/radius-and-typography">
+		<rect x="20" y="780" width="1400" height="320" rx="20" fill="#f5f5f5" stroke="rgba(0,0,0,0.08)" />
+		<text x="40" y="812" font-family="Space Grotesk, Inter, sans-serif" font-size="18" font-weight="600" fill="#191919">Radius Scale &amp; Typography Hierarchy</text>
+		<g id="radius/xs">
+			<rect x="40" y="828" width="152" height="92" rx="14" fill="#ffffff" stroke="rgba(0,0,0,0.08)" />
+			<rect x="88" y="844" width="56" height="40" rx="4" fill="#ebf3ff" stroke="#0057ff" stroke-width="1.5" />
+			<text x="116" y="906" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#191919">xs (4px)</text>
+		</g>
+<g id="radius/sm">
+			<rect x="208" y="828" width="152" height="92" rx="14" fill="#ffffff" stroke="rgba(0,0,0,0.08)" />
+			<rect x="256" y="844" width="56" height="40" rx="8" fill="#ebf3ff" stroke="#0057ff" stroke-width="1.5" />
+			<text x="284" y="906" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#191919">sm (8px)</text>
+		</g>
+<g id="radius/control">
+			<rect x="376" y="828" width="152" height="92" rx="14" fill="#ffffff" stroke="rgba(0,0,0,0.08)" />
+			<rect x="424" y="844" width="56" height="40" rx="10" fill="#ebf3ff" stroke="#0057ff" stroke-width="1.5" />
+			<text x="452" y="906" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#191919">control (10px)</text>
+		</g>
+<g id="radius/md">
+			<rect x="544" y="828" width="152" height="92" rx="14" fill="#ffffff" stroke="rgba(0,0,0,0.08)" />
+			<rect x="592" y="844" width="56" height="40" rx="12" fill="#ebf3ff" stroke="#0057ff" stroke-width="1.5" />
+			<text x="620" y="906" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#191919">md (12px)</text>
+		</g>
+<g id="radius/panel">
+			<rect x="712" y="828" width="152" height="92" rx="14" fill="#ffffff" stroke="rgba(0,0,0,0.08)" />
+			<rect x="760" y="844" width="56" height="40" rx="14" fill="#ebf3ff" stroke="#0057ff" stroke-width="1.5" />
+			<text x="788" y="906" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#191919">panel (14px)</text>
+		</g>
+<g id="radius/card">
+			<rect x="880" y="828" width="152" height="92" rx="14" fill="#ffffff" stroke="rgba(0,0,0,0.08)" />
+			<rect x="928" y="844" width="56" height="40" rx="16" fill="#ebf3ff" stroke="#0057ff" stroke-width="1.5" />
+			<text x="956" y="906" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#191919">card (16px)</text>
+		</g>
+<g id="radius/dialog">
+			<rect x="1048" y="828" width="152" height="92" rx="14" fill="#ffffff" stroke="rgba(0,0,0,0.08)" />
+			<rect x="1096" y="844" width="56" height="40" rx="20" fill="#ebf3ff" stroke="#0057ff" stroke-width="1.5" />
+			<text x="1124" y="906" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#191919">dialog (20px)</text>
+		</g>
+<g id="radius/pill">
+			<rect x="1216" y="828" width="152" height="92" rx="14" fill="#ffffff" stroke="rgba(0,0,0,0.08)" />
+			<rect x="1264" y="844" width="56" height="40" rx="28" fill="#ebf3ff" stroke="#0057ff" stroke-width="1.5" />
+			<text x="1292" y="906" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#191919">pill (9999px)</text>
+		</g>
+		<rect x="32" y="948" width="1376" height="140" rx="14" fill="#ffffff" stroke="rgba(0,0,0,0.08)" />
+		<text x="40" y="995" font-family="Space Grotesk, Inter, sans-serif" font-size="28" font-weight="600" fill="#191919">Display / 28px · Space Grotesk 600</text>
+<text x="40" y="1028" font-family="Inter, sans-serif" font-size="22" font-weight="600" fill="#191919">Heading 2XL / 22px · Inter 600</text>
+<text x="40" y="1054" font-family="Inter, sans-serif" font-size="14" font-weight="500" fill="#191919">Base Strong / 14px · Inter 500 (Figma Base-strong)</text>
+<text x="40" y="1078" font-family="JetBrains Mono, monospace" font-size="12" font-weight="500" fill="#191919">Label / 12px · Inter 500 (Figma Label)  ·  Telemetry: 43.5% · 221.5 KB/s · 1.4 TB</text>
+	</g>
+</svg>

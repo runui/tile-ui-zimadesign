@@ -1,0 +1,18 @@
+{
+	"$schema": "./node_modules/oxlint/configuration_schema.json",
+	"plugins": ["oxc", "unicorn", "node"],
+	"categories": {
+		"correctness": "error"
+	},
+	"ignorePatterns": [
+		"node_modules/**",
+		"packages/*/dist/**",
+		"packages/theme/registry/**",
+		"packages/theme/scss/**",
+		"packages/fonts/scss/**",
+		"packages/icons/svg/**",
+		"docs/figma/plugin/code.js",
+		"example/dist/**",
+		"example/node_modules/**"
+	]
+}

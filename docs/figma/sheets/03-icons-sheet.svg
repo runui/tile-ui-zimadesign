@@ -1,0 +1,367 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="720" viewBox="0 0 1440 720">
+	<rect width="1440" height="720" fill="#f5f5f5" />
+	<g id="Header">
+		<text x="48" y="44" font-family="Space Grotesk, Inter, sans-serif" font-size="22" font-weight="600" fill="#191919">@tile-ui/theme-zimadesign-icons — 03 Icons (72 Components)</text>
+		<text x="48" y="66" font-family="Inter, sans-serif" font-size="13" fill="#6b6b6b">24x24 Grid · 1.75px Rounded Stroke · 42 UI + 30 System &amp; Hardware</text>
+	</g>
+	<g id="icon/system/agent">
+		<rect x="48" y="96" width="96" height="80" rx="12" fill="#ffffff" stroke="rgba(0,0,0,0.08)" />
+		<g transform="translate(84, 114)" fill="none" stroke="#191919" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5l2.2 5.3 5.3 2.2-5.3 2.2L12 18.5l-2.2-5.3-5.3-2.2 5.3-2.2L12 3.5z" /><circle cx="18.5" cy="18.5" r="1.2" /></g>
+		<text x="96" y="162" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#6b6b6b">agent</text>
+	</g>
+<g id="icon/ui/alert-triangle">
+		<rect x="160" y="96" width="96" height="80" rx="12" fill="#ffffff" stroke="rgba(0,0,0,0.08)" />
+		<g transform="translate(196, 114)" fill="none" stroke="#191919" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M10.5 4.5L3.3 17a1.7 1.7 0 0 0 1.5 2.5h14.4a1.7 1.7 0 0 0 1.5-2.5L13.5 4.5a1.7 1.7 0 0 0-3 0z" /><path d="M12 9.5v4" /><circle cx="12" cy="16.5" r="0.6" /></g>
+		<text x="208" y="162" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#6b6b6b">alert-triangle</text>
+	</g>
+<g id="icon/system/app-store">
+		<rect x="272" y="96" width="96" height="80" rx="12" fill="#ffffff" stroke="rgba(0,0,0,0.08)" />
+		<g transform="translate(308, 114)" fill="none" stroke="#191919" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="4" height="4" rx="1.2" /><rect x="10" y="4" width="4" height="4" rx="1.2" /><rect x="16" y="4" width="4" height="4" rx="1.2" /><rect x="4" y="10" width="4" height="4" rx="1.2" /><rect x="10" y="10" width="4" height="4" rx="1.2" /><rect x="16" y="10" width="4" height="4" rx="1.2" /><rect x="4" y="16" width="4" height="4" rx="1.2" /><rect x="10" y="16" width="4" height="4" rx="1.2" /><rect x="16" y="16" width="4" height="4" rx="1.2" /></g>
+		<text x="320" y="162" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#6b6b6b">app-store</text>
+	</g>
+<g id="icon/ui/arrow-down">
+		<rect x="384" y="96" width="96" height="80" rx="12" fill="#ffffff" stroke="rgba(0,0,0,0.08)" />
+		<g transform="translate(420, 114)" fill="none" stroke="#191919" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14" /><path d="M6 13l6 6 6-6" /></g>
+		<text x="432" y="162" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#6b6b6b">arrow-down</text>
+	</g>
+<g id="icon/ui/arrow-left">
+		<rect x="496" y="96" width="96" height="80" rx="12" fill="#ffffff" stroke="rgba(0,0,0,0.08)" />
+		<g transform="translate(532, 114)" fill="none" stroke="#191919" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5" /><path d="M11 6l-6 6 6 6" /></g>
+		<text x="544" y="162" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#6b6b6b">arrow-left</text>
+	</g>
+<g id="icon/ui/arrow-right">
+		<rect x="608" y="96" width="96" height="80" rx="12" fill="#ffffff" stroke="rgba(0,0,0,0.08)" />
+		<g transform="translate(644, 114)" fill="none" stroke="#191919" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14" /><path d="M13 6l6 6-6 6" /></g>
+		<text x="656" y="162" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#6b6b6b">arrow-right</text>
+	</g>
+<g id="icon/ui/arrow-up">
+		<rect x="720" y="96" width="96" height="80" rx="12" fill="#ffffff" stroke="rgba(0,0,0,0.08)" />
+		<g transform="translate(756, 114)" fill="none" stroke="#191919" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5" /><path d="M6 11l6-6 6 6" /></g>
+		<text x="768" y="162" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#6b6b6b">arrow-up</text>
+	</g>
+<g id="icon/ui/arrow-up-right">
+		<rect x="832" y="96" width="96" height="80" rx="12" fill="#ffffff" stroke="rgba(0,0,0,0.08)" />
+		<g transform="translate(868, 114)" fill="none" stroke="#191919" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7" /><path d="M9 7h8v8" /></g>
+		<text x="880" y="162" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#6b6b6b">arrow-up-right</text>
+	</g>
+<g id="icon/system/backup">
+		<rect x="944" y="96" width="96" height="80" rx="12" fill="#ffffff" stroke="rgba(0,0,0,0.08)" />
+		<g transform="translate(980, 114)" fill="none" stroke="#191919" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4.2L19 7v5.2c0 4.2-2.9 7-7 8.3-4.1-1.3-7-4.1-7-8.3V7l7-2.8z" /><path d="M9.2 12.2l2 2 3.8-4" /></g>
+		<text x="992" y="162" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#6b6b6b">backup</text>
+	</g>
+<g id="icon/ui/bell">
+		<rect x="1056" y="96" width="96" height="80" rx="12" fill="#ffffff" stroke="rgba(0,0,0,0.08)" />
+		<g transform="translate(1092, 114)" fill="none" stroke="#191919" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M18 9a6 6 0 1 0-12 0c0 5-2 6.5-2 6.5h16s-2-1.5-2-6.5z" /><path d="M10 19a2.2 2.2 0 0 0 4 0" /></g>
+		<text x="1104" y="162" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#6b6b6b">bell</text>
+	</g>
+<g id="icon/ui/check">
+		<rect x="1168" y="96" width="96" height="80" rx="12" fill="#ffffff" stroke="rgba(0,0,0,0.08)" />
+		<g transform="translate(1204, 114)" fill="none" stroke="#191919" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5" /></g>
+		<text x="1216" y="162" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#6b6b6b">check</text>
+	</g>
+<g id="icon/ui/check-circle">
+		<rect x="1280" y="96" width="96" height="80" rx="12" fill="#ffffff" stroke="rgba(0,0,0,0.08)" />
+		<g transform="translate(1316, 114)" fill="none" stroke="#191919" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5" /><path d="M8.5 12.3l2.3 2.3 4.8-5" /></g>
+		<text x="1328" y="162" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#6b6b6b">check-circle</text>
+	</g>
+<g id="icon/ui/chevron-down">
+		<rect x="48" y="192" width="96" height="80" rx="12" fill="#ffffff" stroke="rgba(0,0,0,0.08)" />
+		<g transform="translate(84, 210)" fill="none" stroke="#191919" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6" /></g>
+		<text x="96" y="258" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#6b6b6b">chevron-down</text>
+	</g>
+<g id="icon/ui/chevron-left">
+		<rect x="160" y="192" width="96" height="80" rx="12" fill="#ffffff" stroke="rgba(0,0,0,0.08)" />
+		<g transform="translate(196, 210)" fill="none" stroke="#191919" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6" /></g>
+		<text x="208" y="258" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#6b6b6b">chevron-left</text>
+	</g>
+<g id="icon/ui/chevron-right">
+		<rect x="272" y="192" width="96" height="80" rx="12" fill="#ffffff" stroke="rgba(0,0,0,0.08)" />
+		<g transform="translate(308, 210)" fill="none" stroke="#191919" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6" /></g>
+		<text x="320" y="258" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#6b6b6b">chevron-right</text>
+	</g>
+<g id="icon/ui/chevron-up">
+		<rect x="384" y="192" width="96" height="80" rx="12" fill="#ffffff" stroke="rgba(0,0,0,0.08)" />
+		<g transform="translate(420, 210)" fill="none" stroke="#191919" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M6 15l6-6 6 6" /></g>
+		<text x="432" y="258" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#6b6b6b">chevron-up</text>
+	</g>
+<g id="icon/ui/close">
+		<rect x="496" y="192" width="96" height="80" rx="12" fill="#ffffff" stroke="rgba(0,0,0,0.08)" />
+		<g transform="translate(532, 210)" fill="none" stroke="#191919" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12" /><path d="M18 6L6 18" /></g>
+		<text x="544" y="258" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#6b6b6b">close</text>
+	</g>
+<g id="icon/system/cloud">
+		<rect x="608" y="192" width="96" height="80" rx="12" fill="#ffffff" stroke="rgba(0,0,0,0.08)" />
+		<g transform="translate(644, 210)" fill="none" stroke="#191919" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 18.5h9.5a4 4 0 0 0 .7-7.9A5.5 5.5 0 0 0 7 9.5a4.5 4.5 0 0 0 .5 9z" /></g>
+		<text x="656" y="258" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#6b6b6b">cloud</text>
+	</g>
+<g id="icon/system/collection">
+		<rect x="720" y="192" width="96" height="80" rx="12" fill="#ffffff" stroke="rgba(0,0,0,0.08)" />
+		<g transform="translate(756, 210)" fill="none" stroke="#191919" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="8" width="16" height="12" rx="2.4" /><path d="M7 5.5h10" /><path d="M9.5 3.5h5" /></g>
+		<text x="768" y="258" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#6b6b6b">collection</text>
+	</g>
+<g id="icon/system/container">
+		<rect x="832" y="192" width="96" height="80" rx="12" fill="#ffffff" stroke="rgba(0,0,0,0.08)" />
+		<g transform="translate(868, 210)" fill="none" stroke="#191919" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5l7.5 4.3v8.4L12 20.5l-7.5-4.3V7.8L12 3.5z" /><path d="M12 12l7.5-4.2" /><path d="M12 12L4.5 7.8" /><path d="M12 12v8.5" /></g>
+		<text x="880" y="258" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#6b6b6b">container</text>
+	</g>
+<g id="icon/ui/copy">
+		<rect x="944" y="192" width="96" height="80" rx="12" fill="#ffffff" stroke="rgba(0,0,0,0.08)" />
+		<g transform="translate(980, 210)" fill="none" stroke="#191919" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2.2" /><path d="M6 15H5.5A1.5 1.5 0 0 1 4 13.5v-8A1.5 1.5 0 0 1 5.5 4h8A1.5 1.5 0 0 1 15 5.5V6" /></g>
+		<text x="992" y="258" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#6b6b6b">copy</text>
+	</g>
+<g id="icon/system/cpu">
+		<rect x="1056" y="192" width="96" height="80" rx="12" fill="#ffffff" stroke="rgba(0,0,0,0.08)" />
+		<g transform="translate(1092, 210)" fill="none" stroke="#191919" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="7" width="10" height="10" rx="2" /><rect x="10" y="10" width="4" height="4" rx="0.8" /><path d="M9.5 3.5V7M14.5 3.5V7M9.5 17v3.5M14.5 17v3.5M3.5 9.5H7M3.5 14.5H7M17 9.5h3.5M17 14.5h3.5" /></g>
+		<text x="1104" y="258" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#6b6b6b">cpu</text>
+	</g>
+<g id="icon/ui/download">
+		<rect x="1168" y="192" width="96" height="80" rx="12" fill="#ffffff" stroke="rgba(0,0,0,0.08)" />
+		<g transform="translate(1204, 210)" fill="none" stroke="#191919" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11" /><path d="M7.5 10.5L12 15l4.5-4.5" /><path d="M4 16v2.5A1.5 1.5 0 0 0 5.5 20h13a1.5 1.5 0 0 0 1.5-1.5V16" /></g>
+		<text x="1216" y="258" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#6b6b6b">download</text>
+	</g>
+<g id="icon/ui/edit">
+		<rect x="1280" y="192" width="96" height="80" rx="12" fill="#ffffff" stroke="rgba(0,0,0,0.08)" />
+		<g transform="translate(1316, 210)" fill="none" stroke="#191919" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h4.2L19 9.2a2.1 2.1 0 0 0-3-3L5.2 17 4 20z" /><path d="M14.5 7.5l3 3" /></g>
+		<text x="1328" y="258" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#6b6b6b">edit</text>
+	</g>
+<g id="icon/system/ethernet">
+		<rect x="48" y="288" width="96" height="80" rx="12" fill="#ffffff" stroke="rgba(0,0,0,0.08)" />
+		<g transform="translate(84, 306)" fill="none" stroke="#191919" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="14" rx="2.4" /><path d="M8 9h8v5h-2v2h-4v-2H8V9z" /><path d="M10 9v2M14 9v2" /></g>
+		<text x="96" y="354" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#6b6b6b">ethernet</text>
+	</g>
+<g id="icon/ui/external-link">
+		<rect x="160" y="288" width="96" height="80" rx="12" fill="#ffffff" stroke="rgba(0,0,0,0.08)" />
+		<g transform="translate(196, 306)" fill="none" stroke="#191919" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6" /><path d="M10 14L20 4" /><path d="M18 13v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5" /></g>
+		<text x="208" y="354" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#6b6b6b">external-link</text>
+	</g>
+<g id="icon/ui/eye">
+		<rect x="272" y="288" width="96" height="80" rx="12" fill="#ffffff" stroke="rgba(0,0,0,0.08)" />
+		<g transform="translate(308, 306)" fill="none" stroke="#191919" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12s3.5-6 9.5-6 9.5 6 9.5 6-3.5 6-9.5 6-9.5-6-9.5-6z" /><circle cx="12" cy="12" r="2.75" /></g>
+		<text x="320" y="354" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#6b6b6b">eye</text>
+	</g>
+<g id="icon/ui/eye-off">
+		<rect x="384" y="288" width="96" height="80" rx="12" fill="#ffffff" stroke="rgba(0,0,0,0.08)" />
+		<g transform="translate(420, 306)" fill="none" stroke="#191919" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3l18 18" /><path d="M10.5 6.2A10 10 0 0 1 12 6c6 0 9.5 6 9.5 6a16 16 0 0 1-3.3 4.1" /><path d="M6.4 6.7C4 8.5 2.5 12 2.5 12s3.5 6 9.5 6c1.8 0 3.4-.5 4.8-1.3" /><path d="M10 10a2.8 2.8 0 0 0 4 4" /></g>
+		<text x="432" y="354" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#6b6b6b">eye-off</text>
+	</g>
+<g id="icon/system/files">
+		<rect x="496" y="288" width="96" height="80" rx="12" fill="#ffffff" stroke="rgba(0,0,0,0.08)" />
+		<g transform="translate(532, 306)" fill="none" stroke="#191919" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 7.5A2 2 0 0 1 5.5 5.5h4.2l2 2h6.8a2 2 0 0 1 2 2v7.5a2 2 0 0 1-2 2h-13a2 2 0 0 1-2-2v-9.5z" /><path d="M3.5 10.5h17" /></g>
+		<text x="544" y="354" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#6b6b6b">files</text>
+	</g>
+<g id="icon/ui/filter">
+		<rect x="608" y="288" width="96" height="80" rx="12" fill="#ffffff" stroke="rgba(0,0,0,0.08)" />
+		<g transform="translate(644, 306)" fill="none" stroke="#191919" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16l-6 7.2V19l-4-2v-3.8L4 6z" /></g>
+		<text x="656" y="354" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#6b6b6b">filter</text>
+	</g>
+<g id="icon/system/folder">
+		<rect x="720" y="288" width="96" height="80" rx="12" fill="#ffffff" stroke="rgba(0,0,0,0.08)" />
+		<g transform="translate(756, 306)" fill="none" stroke="#191919" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 7.5A2 2 0 0 1 5.5 5.5h4.2l2 2h6.8a2 2 0 0 1 2 2v7.5a2 2 0 0 1-2 2h-13a2 2 0 0 1-2-2v-9.5z" /></g>
+		<text x="768" y="354" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#6b6b6b">folder</text>
+	</g>
+<g id="icon/system/gpu">
+		<rect x="832" y="288" width="96" height="80" rx="12" fill="#ffffff" stroke="rgba(0,0,0,0.08)" />
+		<g transform="translate(868, 306)" fill="none" stroke="#191919" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="6.5" width="17" height="11" rx="2.2" /><circle cx="8.4" cy="12" r="2.2" /><circle cx="15.6" cy="12" r="2.2" /><path d="M3.5 10H2M3.5 14H2" /></g>
+		<text x="880" y="354" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#6b6b6b">gpu</text>
+	</g>
+<g id="icon/system/hard-drive">
+		<rect x="944" y="288" width="96" height="80" rx="12" fill="#ffffff" stroke="rgba(0,0,0,0.08)" />
+		<g transform="translate(980, 306)" fill="none" stroke="#191919" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4.5" width="16" height="15" rx="2.5" /><path d="M4 14.5h16" /><circle cx="8" cy="17" r="0.7" /><path d="M13 17h3.5" /><circle cx="12" cy="9.5" r="2.2" /></g>
+		<text x="992" y="354" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#6b6b6b">hard-drive</text>
+	</g>
+<g id="icon/ui/home">
+		<rect x="1056" y="288" width="96" height="80" rx="12" fill="#ffffff" stroke="rgba(0,0,0,0.08)" />
+		<g transform="translate(1092, 306)" fill="none" stroke="#191919" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.5L12 4l8 6.5V19a1.5 1.5 0 0 1-1.5 1.5H5.5A1.5 1.5 0 0 1 4 19v-8.5z" /><path d="M9.5 20.5V14a1.5 1.5 0 0 1 1.5-1.5h2a1.5 1.5 0 0 1 1.5 1.5v6.5" /></g>
+		<text x="1104" y="354" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#6b6b6b">home</text>
+	</g>
+<g id="icon/ui/info">
+		<rect x="1168" y="288" width="96" height="80" rx="12" fill="#ffffff" stroke="rgba(0,0,0,0.08)" />
+		<g transform="translate(1204, 306)" fill="none" stroke="#191919" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5" /><path d="M12 11v5" /><circle cx="12" cy="8" r="0.6" /></g>
+		<text x="1216" y="354" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#6b6b6b">info</text>
+	</g>
+<g id="icon/system/insights">
+		<rect x="1280" y="288" width="96" height="80" rx="12" fill="#ffffff" stroke="rgba(0,0,0,0.08)" />
+		<g transform="translate(1316, 306)" fill="none" stroke="#191919" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4.5" width="17" height="15" rx="3" /><path d="M6.5 13h2.4l1.8-4 2.4 6 1.7-3h2.7" /></g>
+		<text x="1328" y="354" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#6b6b6b">insights</text>
+	</g>
+<g id="icon/ui/link">
+		<rect x="48" y="384" width="96" height="80" rx="12" fill="#ffffff" stroke="rgba(0,0,0,0.08)" />
+		<g transform="translate(84, 402)" fill="none" stroke="#191919" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 14.5l5-5" /><path d="M11 7l1.8-1.8a3.6 3.6 0 1 1 5.1 5.1L16 12" /><path d="M13 17l-1.8 1.8a3.6 3.6 0 1 1-5.1-5.1L8 12" /></g>
+		<text x="96" y="450" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#6b6b6b">link</text>
+	</g>
+<g id="icon/ui/lock">
+		<rect x="160" y="384" width="96" height="80" rx="12" fill="#ffffff" stroke="rgba(0,0,0,0.08)" />
+		<g transform="translate(196, 402)" fill="none" stroke="#191919" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="10.5" width="14" height="9.5" rx="2.2" /><path d="M8.5 10.5V7.5a3.5 3.5 0 0 1 7 0v3" /><circle cx="12" cy="15.2" r="1" /></g>
+		<text x="208" y="450" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#6b6b6b">lock</text>
+	</g>
+<g id="icon/system/memory">
+		<rect x="272" y="384" width="96" height="80" rx="12" fill="#ffffff" stroke="rgba(0,0,0,0.08)" />
+		<g transform="translate(308, 402)" fill="none" stroke="#191919" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="7" width="17" height="8" rx="1.8" /><path d="M7.5 10v2M12 10v2M16.5 10v2" /><path d="M6.5 15v3M10 15v3M14 15v3M17.5 15v3" /></g>
+		<text x="320" y="450" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#6b6b6b">memory</text>
+	</g>
+<g id="icon/ui/menu">
+		<rect x="384" y="384" width="96" height="80" rx="12" fill="#ffffff" stroke="rgba(0,0,0,0.08)" />
+		<g transform="translate(420, 402)" fill="none" stroke="#191919" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16" /><path d="M4 12h16" /><path d="M4 17h16" /></g>
+		<text x="432" y="450" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#6b6b6b">menu</text>
+	</g>
+<g id="icon/ui/minus">
+		<rect x="496" y="384" width="96" height="80" rx="12" fill="#ffffff" stroke="rgba(0,0,0,0.08)" />
+		<g transform="translate(532, 402)" fill="none" stroke="#191919" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14" /></g>
+		<text x="544" y="450" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#6b6b6b">minus</text>
+	</g>
+<g id="icon/ui/monitor">
+		<rect x="608" y="384" width="96" height="80" rx="12" fill="#ffffff" stroke="rgba(0,0,0,0.08)" />
+		<g transform="translate(644, 402)" fill="none" stroke="#191919" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="12" rx="2.2" /><path d="M8.5 20h7" /><path d="M12 16.5V20" /></g>
+		<text x="656" y="450" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#6b6b6b">monitor</text>
+	</g>
+<g id="icon/ui/moon">
+		<rect x="720" y="384" width="96" height="80" rx="12" fill="#ffffff" stroke="rgba(0,0,0,0.08)" />
+		<g transform="translate(756, 402)" fill="none" stroke="#191919" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M19.5 14.2A7.5 7.5 0 1 1 9.8 4.5a6.2 6.2 0 0 0 9.7 9.7z" /></g>
+		<text x="768" y="450" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#6b6b6b">moon</text>
+	</g>
+<g id="icon/ui/more-horizontal">
+		<rect x="832" y="384" width="96" height="80" rx="12" fill="#ffffff" stroke="rgba(0,0,0,0.08)" />
+		<g transform="translate(868, 402)" fill="none" stroke="#191919" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="12" r="1.25" /><circle cx="12" cy="12" r="1.25" /><circle cx="18" cy="12" r="1.25" /></g>
+		<text x="880" y="450" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#6b6b6b">more-horizontal</text>
+	</g>
+<g id="icon/ui/more-vertical">
+		<rect x="944" y="384" width="96" height="80" rx="12" fill="#ffffff" stroke="rgba(0,0,0,0.08)" />
+		<g transform="translate(980, 402)" fill="none" stroke="#191919" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="6" r="1.25" /><circle cx="12" cy="12" r="1.25" /><circle cx="12" cy="18" r="1.25" /></g>
+		<text x="992" y="450" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#6b6b6b">more-vertical</text>
+	</g>
+<g id="icon/system/mount">
+		<rect x="1056" y="384" width="96" height="80" rx="12" fill="#ffffff" stroke="rgba(0,0,0,0.08)" />
+		<g transform="translate(1092, 402)" fill="none" stroke="#191919" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v8" /><path d="M8.5 8.5L12 12l3.5-3.5" /><rect x="4" y="14.5" width="16" height="5" rx="2" /><circle cx="8" cy="17" r="0.7" /></g>
+		<text x="1104" y="450" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#6b6b6b">mount</text>
+	</g>
+<g id="icon/system/movie">
+		<rect x="1168" y="384" width="96" height="80" rx="12" fill="#ffffff" stroke="rgba(0,0,0,0.08)" />
+		<g transform="translate(1204, 402)" fill="none" stroke="#191919" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="14" rx="2.4" /><path d="M10 9.5l5 2.5-5 2.5v-5z" /></g>
+		<text x="1216" y="450" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#6b6b6b">movie</text>
+	</g>
+<g id="icon/system/nas-device">
+		<rect x="1280" y="384" width="96" height="80" rx="12" fill="#ffffff" stroke="rgba(0,0,0,0.08)" />
+		<g transform="translate(1316, 402)" fill="none" stroke="#191919" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3.5" width="16" height="17" rx="2.8" /><path d="M8 6.5v7" /><path d="M12 6.5v7" /><path d="M16 6.5v7" /><circle cx="8" cy="17" r="0.5" /><circle cx="12" cy="17" r="0.5" /><circle cx="16" cy="17" r="0.5" /></g>
+		<text x="1328" y="450" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#6b6b6b">nas-device</text>
+	</g>
+<g id="icon/system/network">
+		<rect x="48" y="480" width="96" height="80" rx="12" fill="#ffffff" stroke="rgba(0,0,0,0.08)" />
+		<g transform="translate(84, 498)" fill="none" stroke="#191919" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="9.5" y="3.5" width="5" height="4.5" rx="1.2" /><rect x="3.5" y="16" width="5" height="4.5" rx="1.2" /><rect x="15.5" y="16" width="5" height="4.5" rx="1.2" /><path d="M12 8v4M6 16v-2a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v2" /></g>
+		<text x="96" y="546" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#6b6b6b">network</text>
+	</g>
+<g id="icon/system/peer-drop">
+		<rect x="160" y="480" width="96" height="80" rx="12" fill="#ffffff" stroke="rgba(0,0,0,0.08)" />
+		<g transform="translate(196, 498)" fill="none" stroke="#191919" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="2" /><path d="M8.5 15.5a5 5 0 1 1 7 0" /><path d="M5.6 18.4a9 9 0 1 1 12.8 0" /><path d="M12 14v6" /></g>
+		<text x="208" y="546" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#6b6b6b">peer-drop</text>
+	</g>
+<g id="icon/system/photos">
+		<rect x="272" y="480" width="96" height="80" rx="12" fill="#ffffff" stroke="rgba(0,0,0,0.08)" />
+		<g transform="translate(308, 498)" fill="none" stroke="#191919" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4.5" width="17" height="15" rx="2.5" /><circle cx="9" cy="9.5" r="1.5" /><path d="M5.5 17.5l4.2-4.2a1.2 1.2 0 0 1 1.7 0l1.8 1.8 2.4-2.4a1.2 1.2 0 0 1 1.7 0l2.2 2.3" /></g>
+		<text x="320" y="546" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#6b6b6b">photos</text>
+	</g>
+<g id="icon/ui/plus">
+		<rect x="384" y="480" width="96" height="80" rx="12" fill="#ffffff" stroke="rgba(0,0,0,0.08)" />
+		<g transform="translate(420, 498)" fill="none" stroke="#191919" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14" /><path d="M5 12h14" /></g>
+		<text x="432" y="546" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#6b6b6b">plus</text>
+	</g>
+<g id="icon/system/power">
+		<rect x="496" y="480" width="96" height="80" rx="12" fill="#ffffff" stroke="rgba(0,0,0,0.08)" />
+		<g transform="translate(532, 498)" fill="none" stroke="#191919" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v7" /><path d="M7.2 6.8a7.5 7.5 0 1 0 9.6 0" /></g>
+		<text x="544" y="546" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#6b6b6b">power</text>
+	</g>
+<g id="icon/system/raid">
+		<rect x="608" y="480" width="96" height="80" rx="12" fill="#ffffff" stroke="rgba(0,0,0,0.08)" />
+		<g transform="translate(644, 498)" fill="none" stroke="#191919" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="6.5" rx="7.5" ry="2.5" /><path d="M4.5 6.5v11c0 1.4 3.4 2.5 7.5 2.5s7.5-1.1 7.5-2.5v-11" /><path d="M4.5 12c0 1.4 3.4 2.5 7.5 2.5s7.5-1.1 7.5-2.5" /></g>
+		<text x="656" y="546" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#6b6b6b">raid</text>
+	</g>
+<g id="icon/ui/refresh">
+		<rect x="720" y="480" width="96" height="80" rx="12" fill="#ffffff" stroke="rgba(0,0,0,0.08)" />
+		<g transform="translate(756, 498)" fill="none" stroke="#191919" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 0 0-14.2-4.8L4 8" /><path d="M4 4v4h4" /><path d="M4 13a8 8 0 0 0 14.2 4.8L20 16" /><path d="M20 20v-4h-4" /></g>
+		<text x="768" y="546" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#6b6b6b">refresh</text>
+	</g>
+<g id="icon/ui/search">
+		<rect x="832" y="480" width="96" height="80" rx="12" fill="#ffffff" stroke="rgba(0,0,0,0.08)" />
+		<g transform="translate(868, 498)" fill="none" stroke="#191919" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6.5" /><path d="M16 16l4 4" /></g>
+		<text x="880" y="546" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#6b6b6b">search</text>
+	</g>
+<g id="icon/system/server">
+		<rect x="944" y="480" width="96" height="80" rx="12" fill="#ffffff" stroke="rgba(0,0,0,0.08)" />
+		<g transform="translate(980, 498)" fill="none" stroke="#191919" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4" width="17" height="6.5" rx="2" /><rect x="3.5" y="13.5" width="17" height="6.5" rx="2" /><circle cx="7.5" cy="7.25" r="0.8" /><circle cx="7.5" cy="16.75" r="0.8" /><path d="M12 7.25h4.5" /><path d="M12 16.75h4.5" /></g>
+		<text x="992" y="546" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#6b6b6b">server</text>
+	</g>
+<g id="icon/system/settings">
+		<rect x="1056" y="480" width="96" height="80" rx="12" fill="#ffffff" stroke="rgba(0,0,0,0.08)" />
+		<g transform="translate(1092, 498)" fill="none" stroke="#191919" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="2.75" /><circle cx="12" cy="12" r="6.5" /><path d="M12 3v2.5M12 18.5v2.5M3 12h2.5M18.5 12h2.5M5.6 5.6l1.8 1.8M16.6 16.6l1.8 1.8M18.4 5.6l-1.8 1.8M7.4 16.6l-1.8 1.8" /></g>
+		<text x="1104" y="546" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#6b6b6b">settings</text>
+	</g>
+<g id="icon/ui/share">
+		<rect x="1168" y="480" width="96" height="80" rx="12" fill="#ffffff" stroke="rgba(0,0,0,0.08)" />
+		<g transform="translate(1204, 498)" fill="none" stroke="#191919" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="17.5" cy="5.5" r="2.5" /><circle cx="6.5" cy="12" r="2.5" /><circle cx="17.5" cy="18.5" r="2.5" /><path d="M8.7 10.7l6.6-3.9" /><path d="M8.7 13.3l6.6 3.9" /></g>
+		<text x="1216" y="546" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#6b6b6b">share</text>
+	</g>
+<g id="icon/ui/sliders">
+		<rect x="1280" y="480" width="96" height="80" rx="12" fill="#ffffff" stroke="rgba(0,0,0,0.08)" />
+		<g transform="translate(1316, 498)" fill="none" stroke="#191919" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h4" /><path d="M12 7h8" /><circle cx="10" cy="7" r="2" /><path d="M4 17h10" /><path d="M18 17h2" /><circle cx="16" cy="17" r="2" /></g>
+		<text x="1328" y="546" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#6b6b6b">sliders</text>
+	</g>
+<g id="icon/system/ssd">
+		<rect x="48" y="576" width="96" height="80" rx="12" fill="#ffffff" stroke="rgba(0,0,0,0.08)" />
+		<g transform="translate(84, 594)" fill="none" stroke="#191919" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="7" width="17" height="10" rx="2" /><rect x="7" y="9.8" width="4.5" height="4.4" rx="0.8" /><path d="M14.5 10h2.5M14.5 14h2.5M20.5 10.5h-1.5v3h1.5" /></g>
+		<text x="96" y="642" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#6b6b6b">ssd</text>
+	</g>
+<g id="icon/ui/sun">
+		<rect x="160" y="576" width="96" height="80" rx="12" fill="#ffffff" stroke="rgba(0,0,0,0.08)" />
+		<g transform="translate(196, 594)" fill="none" stroke="#191919" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4" /><path d="M12 3v2" /><path d="M12 19v2" /><path d="M3 12h2" /><path d="M19 12h2" /><path d="M5.6 5.6l1.4 1.4" /><path d="M17 17l1.4 1.4" /><path d="M18.4 5.6L17 7" /><path d="M7 17l-1.4 1.4" /></g>
+		<text x="208" y="642" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#6b6b6b">sun</text>
+	</g>
+<g id="icon/system/terminal">
+		<rect x="272" y="576" width="96" height="80" rx="12" fill="#ffffff" stroke="rgba(0,0,0,0.08)" />
+		<g transform="translate(308, 594)" fill="none" stroke="#191919" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4.5" width="17" height="15" rx="2.6" /><path d="M7.5 9.5l3 2.5-3 2.5" /><path d="M12.5 14.5h4" /></g>
+		<text x="320" y="642" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#6b6b6b">terminal</text>
+	</g>
+<g id="icon/ui/trash">
+		<rect x="384" y="576" width="96" height="80" rx="12" fill="#ffffff" stroke="rgba(0,0,0,0.08)" />
+		<g transform="translate(420, 594)" fill="none" stroke="#191919" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16" /><path d="M9 7V5a1.5 1.5 0 0 1 1.5-1.5h3A1.5 1.5 0 0 1 15 5v2" /><path d="M6.5 7l.8 11.5A2 2 0 0 0 9.3 20.5h5.4a2 2 0 0 0 2-2L17.5 7" /><path d="M10 11v5" /><path d="M14 11v5" /></g>
+		<text x="432" y="642" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#6b6b6b">trash</text>
+	</g>
+<g id="icon/ui/unlock">
+		<rect x="496" y="576" width="96" height="80" rx="12" fill="#ffffff" stroke="rgba(0,0,0,0.08)" />
+		<g transform="translate(532, 594)" fill="none" stroke="#191919" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="10.5" width="14" height="9.5" rx="2.2" /><path d="M8.5 10.5V7.5a3.5 3.5 0 0 1 6.7-1.4" /><circle cx="12" cy="15.2" r="1" /></g>
+		<text x="544" y="642" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#6b6b6b">unlock</text>
+	</g>
+<g id="icon/ui/upload">
+		<rect x="608" y="576" width="96" height="80" rx="12" fill="#ffffff" stroke="rgba(0,0,0,0.08)" />
+		<g transform="translate(644, 594)" fill="none" stroke="#191919" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V4" /><path d="M7.5 8.5L12 4l4.5 4.5" /><path d="M4 16v2.5A1.5 1.5 0 0 0 5.5 20h13a1.5 1.5 0 0 0 1.5-1.5V16" /></g>
+		<text x="656" y="642" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#6b6b6b">upload</text>
+	</g>
+<g id="icon/system/usb">
+		<rect x="720" y="576" width="96" height="80" rx="12" fill="#ffffff" stroke="rgba(0,0,0,0.08)" />
+		<g transform="translate(756, 594)" fill="none" stroke="#191919" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v14" /><path d="M10 6L12 4l2 2" /><path d="M12 15.2l-5.5-3V10.4" /><path d="M12 13.5l5.5-3V9.2" /><circle cx="6.5" cy="9.2" r="1.2" /><rect x="16.3" y="6.8" width="2.4" height="2.4" rx="0.4" /><circle cx="12" cy="19.5" r="1.5" /></g>
+		<text x="768" y="642" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#6b6b6b">usb</text>
+	</g>
+<g id="icon/ui/user">
+		<rect x="832" y="576" width="96" height="80" rx="12" fill="#ffffff" stroke="rgba(0,0,0,0.08)" />
+		<g transform="translate(868, 594)" fill="none" stroke="#191919" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8.5" r="3.5" /><path d="M5 19.5c1.3-3.2 4-4.8 7-4.8s5.7 1.6 7 4.8" /></g>
+		<text x="880" y="642" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#6b6b6b">user</text>
+	</g>
+<g id="icon/system/virtual-machine">
+		<rect x="944" y="576" width="96" height="80" rx="12" fill="#ffffff" stroke="rgba(0,0,0,0.08)" />
+		<g transform="translate(980, 594)" fill="none" stroke="#191919" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4" width="17" height="11.5" rx="2.2" /><path d="M12 7.5l3 1.7v3.4l-3 1.7-3-1.7V9.2l3-1.7z" /><path d="M8 19.5h8" /><path d="M12 15.5v4" /></g>
+		<text x="992" y="642" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#6b6b6b">virtual-machine</text>
+	</g>
+<g id="icon/system/wifi">
+		<rect x="1056" y="576" width="96" height="80" rx="12" fill="#ffffff" stroke="rgba(0,0,0,0.08)" />
+		<g transform="translate(1092, 594)" fill="none" stroke="#191919" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.5a11.5 11.5 0 0 1 16 0" /><path d="M7.2 13a7.2 7.2 0 0 1 9.6 0" /><path d="M10.2 16.4a2.8 2.8 0 0 1 3.6 0" /><circle cx="12" cy="19" r="0.9" /></g>
+		<text x="1104" y="642" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#6b6b6b">wifi</text>
+	</g>
+<g id="icon/ui/x-circle">
+		<rect x="1168" y="576" width="96" height="80" rx="12" fill="#ffffff" stroke="rgba(0,0,0,0.08)" />
+		<g transform="translate(1204, 594)" fill="none" stroke="#191919" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5" /><path d="M9.2 9.2l5.6 5.6" /><path d="M14.8 9.2l-5.6 5.6" /></g>
+		<text x="1216" y="642" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#6b6b6b">x-circle</text>
+	</g>
+<g id="icon/system/zima-mark">
+		<rect x="1280" y="576" width="96" height="80" rx="12" fill="#ffffff" stroke="rgba(0,0,0,0.08)" />
+		<g transform="translate(1316, 594)" fill="none" stroke="#191919" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="17" height="17" rx="4.5" /><path d="M7.5 8.5h4l-4 4h4" /><path d="M14.5 8.5h2" /><path d="M15.5 8.5v4" /><path d="M7.5 16v-2l2 1.4 2-1.4v2" /><path d="M13.8 16l1.7-3 1.7 3" /></g>
+		<text x="1328" y="642" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#6b6b6b">zima-mark</text>
+	</g>
+</svg>

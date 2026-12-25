@@ -1,0 +1,804 @@
+{
+  "$schema": "https://tr.designtokens.org/format/",
+  "$metadata": {
+    "name": "@tile-ui/theme-zimadesign",
+    "version": "0.1.0",
+    "source": "packages/theme/scss/theme.scss",
+    "reference": "ZimaOS 2.0 / Zima Design System 3.0"
+  },
+  "color": {
+    "light": {
+      "surface": {
+        "canvas": {
+          "$type": "color",
+          "$value": "#f5f5f5",
+          "$description": "Primary workspace canvas"
+        },
+        "sidebar": {
+          "$type": "color",
+          "$value": "#ebebeb",
+          "$description": "208px navigation sidebar rail"
+        },
+        "recessed": {
+          "$type": "color",
+          "$value": "#f2f2ef",
+          "$description": "Muted / recessed track surface"
+        },
+        "subtle": {
+          "$type": "color",
+          "$value": "#fafafa",
+          "$description": "Subtle secondary neutral hover surface"
+        },
+        "card": {
+          "$type": "color",
+          "$value": "#ffffff",
+          "$description": "Base card and grouped settings surface"
+        },
+        "overlay": {
+          "$type": "color",
+          "$value": "rgb(255 255 255 / 0.97)",
+          "$description": "Floating popover, menu, and dialog surface"
+        },
+        "selected": {
+          "$type": "color",
+          "$value": "#ffffff",
+          "$description": "Active sidebar item and sliding tab capsule"
+        }
+      },
+      "text": {
+        "primary": {
+          "$type": "color",
+          "$value": "#191919",
+          "$description": "Primary UI ink"
+        },
+        "strong": {
+          "$type": "color",
+          "$value": "#0a0a09",
+          "$description": "High-emphasis heading ink"
+        },
+        "secondary": {
+          "$type": "color",
+          "$value": "#6b6b6b",
+          "$description": "Secondary metadata ink"
+        },
+        "sidebar-label": {
+          "$type": "color",
+          "$value": "#63635d",
+          "$description": "Sidebar section label (AA calibrated on sidebar)"
+        },
+        "tertiary": {
+          "$type": "color",
+          "$value": "#9b9b9b",
+          "$description": "Placeholder and tertiary ink"
+        }
+      },
+      "border": {
+        "divider": {
+          "$type": "color",
+          "$value": "rgb(0 0 0 / 0.06)",
+          "$description": "Hairline card border and row divider"
+        },
+        "overlay": {
+          "$type": "color",
+          "$value": "rgb(0 0 0 / 0.08)",
+          "$description": "Floating overlay panel border"
+        },
+        "control": {
+          "$type": "color",
+          "$value": "rgb(0 0 0 / 0.12)",
+          "$description": "Default input and control border"
+        },
+        "strong": {
+          "$type": "color",
+          "$value": "rgb(0 0 0 / 0.22)",
+          "$description": "Strong outlined control border"
+        }
+      },
+      "brand": {
+        "accent": {
+          "$type": "color",
+          "$value": "#0057ff",
+          "$description": "Signature Zima Blue emphasis"
+        },
+        "fill": {
+          "$type": "color",
+          "$value": "#0057ff",
+          "$description": "Filled primary button / badge background (AA calibrated)"
+        },
+        "foreground": {
+          "$type": "color",
+          "$value": "#ffffff",
+          "$description": "Primary filled button and badge label ink"
+        },
+        "hover": {
+          "$type": "color",
+          "$value": "#0047db",
+          "$description": "Primary hover fill"
+        },
+        "active": {
+          "$type": "color",
+          "$value": "#0039b8",
+          "$description": "Primary pressed fill"
+        },
+        "tint": {
+          "$type": "color",
+          "$value": "rgb(0 87 255 / 0.1)",
+          "$description": "Soft brand surface tint"
+        },
+        "link": {
+          "$type": "color",
+          "$value": "#0047db",
+          "$description": "Accessible link text"
+        },
+        "focus-ring": {
+          "$type": "color",
+          "$value": "rgb(0 87 255 / 0.3)",
+          "$description": "3px translucent focus ring halo"
+        }
+      },
+      "status": {
+        "success": {
+          "$type": "color",
+          "$value": "#22c55e",
+          "$description": "Success indicator"
+        },
+        "success-border": {
+          "$type": "color",
+          "$value": "rgb(31 157 85 / 0.3)",
+          "$description": "Success tinted surface border"
+        },
+        "success-tint": {
+          "$type": "color",
+          "$value": "#edf8f0",
+          "$description": "Success soft surface"
+        },
+        "success-text": {
+          "$type": "color",
+          "$value": "#176b3a",
+          "$description": "Success accessible text"
+        },
+        "warning": {
+          "$type": "color",
+          "$value": "#d99100",
+          "$description": "Warning indicator"
+        },
+        "warning-border": {
+          "$type": "color",
+          "$value": "rgb(217 145 0 / 0.34)",
+          "$description": "Warning tinted surface border"
+        },
+        "warning-tint": {
+          "$type": "color",
+          "$value": "#fff7e2",
+          "$description": "Warning soft surface"
+        },
+        "warning-text": {
+          "$type": "color",
+          "$value": "#765000",
+          "$description": "Warning accessible text"
+        },
+        "danger": {
+          "$type": "color",
+          "$value": "#e25735",
+          "$description": "Danger border / chart indicator"
+        },
+        "danger-border": {
+          "$type": "color",
+          "$value": "rgb(226 87 53 / 0.3)",
+          "$description": "Danger tinted surface border"
+        },
+        "danger-fill": {
+          "$type": "color",
+          "$value": "#d14322",
+          "$description": "Filled destructive button / badge background"
+        },
+        "danger-foreground": {
+          "$type": "color",
+          "$value": "#ffffff",
+          "$description": "Destructive button label ink"
+        },
+        "danger-tint": {
+          "$type": "color",
+          "$value": "#fff1ec",
+          "$description": "Danger soft surface"
+        },
+        "danger-text": {
+          "$type": "color",
+          "$value": "#a13923",
+          "$description": "Danger accessible text"
+        },
+        "info": {
+          "$type": "color",
+          "$value": "#0057ff",
+          "$description": "Info indicator"
+        },
+        "info-border": {
+          "$type": "color",
+          "$value": "rgb(0 87 255 / 0.24)",
+          "$description": "Info tinted surface border"
+        },
+        "info-tint": {
+          "$type": "color",
+          "$value": "#ebf3ff",
+          "$description": "Info soft surface"
+        },
+        "info-text": {
+          "$type": "color",
+          "$value": "#0047bd",
+          "$description": "Info accessible text"
+        }
+      },
+      "chart": {
+        "series-1": {
+          "$type": "color",
+          "$value": "#0057ff",
+          "$description": "Primary telemetry series (Zima Blue)"
+        },
+        "series-2": {
+          "$type": "color",
+          "$value": "#22c55e",
+          "$description": "Secondary telemetry series (Emerald)"
+        },
+        "series-3": {
+          "$type": "color",
+          "$value": "#d99100",
+          "$description": "Tertiary telemetry series (Amber)"
+        },
+        "series-4": {
+          "$type": "color",
+          "$value": "#7c3aed",
+          "$description": "Quaternary telemetry series (Violet)"
+        },
+        "series-5": {
+          "$type": "color",
+          "$value": "#e25735",
+          "$description": "Alert telemetry series (Coral)"
+        }
+      },
+      "overlay": {
+        "scrim": {
+          "$type": "color",
+          "$value": "rgb(10 10 9 / 0.42)",
+          "$description": "Modal backdrop scrim"
+        },
+        "tooltip-bg": {
+          "$type": "color",
+          "$value": "rgb(25 25 25 / 0.94)",
+          "$description": "Floating inverted tooltip background"
+        },
+        "tooltip-fg": {
+          "$type": "color",
+          "$value": "#ffffff",
+          "$description": "Floating tooltip foreground ink"
+        }
+      },
+      "control": {
+        "secondary-bg": {
+          "$type": "color",
+          "$value": "rgb(51 51 51 / 0.055)",
+          "$description": "Secondary button and neutral badge fill"
+        },
+        "switch-track": {
+          "$type": "color",
+          "$value": "rgb(0 0 0 / 0.16)",
+          "$description": "Unchecked switch track background"
+        },
+        "switch-thumb": {
+          "$type": "color",
+          "$value": "#ffffff",
+          "$description": "Switch and slider thumb surface"
+        },
+        "tabs-track": {
+          "$type": "color",
+          "$value": "rgb(0 0 0 / 0.065)",
+          "$description": "Segmented tabs pill track background"
+        },
+        "track": {
+          "$type": "color",
+          "$value": "rgb(0 0 0 / 0.06)",
+          "$description": "Progress and slider recessed track fill"
+        },
+        "tint": {
+          "$type": "color",
+          "$value": "rgb(0 0 0 / 0.05)",
+          "$description": "Interactive hover and active menu item highlight"
+        }
+      }
+    },
+    "dark": {
+      "surface": {
+        "canvas": {
+          "$type": "color",
+          "$value": "#191919",
+          "$description": "Primary workspace canvas"
+        },
+        "sidebar": {
+          "$type": "color",
+          "$value": "#0e0e0e",
+          "$description": "208px navigation sidebar rail"
+        },
+        "recessed": {
+          "$type": "color",
+          "$value": "#181817",
+          "$description": "Muted / recessed track surface"
+        },
+        "subtle": {
+          "$type": "color",
+          "$value": "#242422",
+          "$description": "Subtle secondary neutral hover surface"
+        },
+        "card": {
+          "$type": "color",
+          "$value": "#20201e",
+          "$description": "Base card and grouped settings surface"
+        },
+        "overlay": {
+          "$type": "color",
+          "$value": "#252523",
+          "$description": "Floating popover, menu, and dialog surface"
+        },
+        "selected": {
+          "$type": "color",
+          "$value": "#2b2b28",
+          "$description": "Active sidebar item and sliding tab capsule"
+        }
+      },
+      "text": {
+        "primary": {
+          "$type": "color",
+          "$value": "#f2f2ef",
+          "$description": "Primary UI ink"
+        },
+        "strong": {
+          "$type": "color",
+          "$value": "#ffffff",
+          "$description": "High-emphasis heading ink"
+        },
+        "secondary": {
+          "$type": "color",
+          "$value": "#aaa9a2",
+          "$description": "Secondary metadata ink"
+        },
+        "sidebar-label": {
+          "$type": "color",
+          "$value": "#aaa9a2",
+          "$description": "Sidebar section label (AA calibrated on sidebar)"
+        },
+        "tertiary": {
+          "$type": "color",
+          "$value": "#7c7c76",
+          "$description": "Placeholder and tertiary ink"
+        }
+      },
+      "border": {
+        "divider": {
+          "$type": "color",
+          "$value": "rgb(255 255 255 / 0.07)",
+          "$description": "Hairline card border and row divider"
+        },
+        "overlay": {
+          "$type": "color",
+          "$value": "rgb(255 255 255 / 0.1)",
+          "$description": "Floating overlay panel border"
+        },
+        "control": {
+          "$type": "color",
+          "$value": "rgb(255 255 255 / 0.12)",
+          "$description": "Default input and control border"
+        },
+        "strong": {
+          "$type": "color",
+          "$value": "rgb(255 255 255 / 0.22)",
+          "$description": "Strong outlined control border"
+        }
+      },
+      "brand": {
+        "accent": {
+          "$type": "color",
+          "$value": "#3378ff",
+          "$description": "Signature Zima Blue emphasis"
+        },
+        "fill": {
+          "$type": "color",
+          "$value": "#2468f2",
+          "$description": "Filled primary button / badge background (AA calibrated)"
+        },
+        "foreground": {
+          "$type": "color",
+          "$value": "#ffffff",
+          "$description": "Primary filled button and badge label ink"
+        },
+        "hover": {
+          "$type": "color",
+          "$value": "#3b7cff",
+          "$description": "Primary hover fill"
+        },
+        "active": {
+          "$type": "color",
+          "$value": "#1d58d8",
+          "$description": "Primary pressed fill"
+        },
+        "tint": {
+          "$type": "color",
+          "$value": "rgb(51 120 255 / 0.17)",
+          "$description": "Soft brand surface tint"
+        },
+        "link": {
+          "$type": "color",
+          "$value": "#669fff",
+          "$description": "Accessible link text"
+        },
+        "focus-ring": {
+          "$type": "color",
+          "$value": "rgb(51 120 255 / 0.36)",
+          "$description": "3px translucent focus ring halo"
+        }
+      },
+      "status": {
+        "success": {
+          "$type": "color",
+          "$value": "#54c979",
+          "$description": "Success indicator"
+        },
+        "success-border": {
+          "$type": "color",
+          "$value": "rgb(84 201 121 / 0.32)",
+          "$description": "Success tinted surface border"
+        },
+        "success-tint": {
+          "$type": "color",
+          "$value": "rgb(84 201 121 / 0.14)",
+          "$description": "Success soft surface"
+        },
+        "success-text": {
+          "$type": "color",
+          "$value": "#8fe3a8",
+          "$description": "Success accessible text"
+        },
+        "warning": {
+          "$type": "color",
+          "$value": "#ffb224",
+          "$description": "Warning indicator"
+        },
+        "warning-border": {
+          "$type": "color",
+          "$value": "rgb(255 178 36 / 0.34)",
+          "$description": "Warning tinted surface border"
+        },
+        "warning-tint": {
+          "$type": "color",
+          "$value": "rgb(255 178 36 / 0.15)",
+          "$description": "Warning soft surface"
+        },
+        "warning-text": {
+          "$type": "color",
+          "$value": "#ffd077",
+          "$description": "Warning accessible text"
+        },
+        "danger": {
+          "$type": "color",
+          "$value": "#ff795d",
+          "$description": "Danger border / chart indicator"
+        },
+        "danger-border": {
+          "$type": "color",
+          "$value": "rgb(255 121 93 / 0.32)",
+          "$description": "Danger tinted surface border"
+        },
+        "danger-fill": {
+          "$type": "color",
+          "$value": "#ff795d",
+          "$description": "Filled destructive button / badge background"
+        },
+        "danger-foreground": {
+          "$type": "color",
+          "$value": "#121211",
+          "$description": "Destructive button label ink"
+        },
+        "danger-tint": {
+          "$type": "color",
+          "$value": "rgb(255 121 93 / 0.14)",
+          "$description": "Danger soft surface"
+        },
+        "danger-text": {
+          "$type": "color",
+          "$value": "#ff9e8a",
+          "$description": "Danger accessible text"
+        },
+        "info": {
+          "$type": "color",
+          "$value": "#3378ff",
+          "$description": "Info indicator"
+        },
+        "info-border": {
+          "$type": "color",
+          "$value": "rgb(51 120 255 / 0.3)",
+          "$description": "Info tinted surface border"
+        },
+        "info-tint": {
+          "$type": "color",
+          "$value": "rgb(51 120 255 / 0.14)",
+          "$description": "Info soft surface"
+        },
+        "info-text": {
+          "$type": "color",
+          "$value": "#99c1ff",
+          "$description": "Info accessible text"
+        }
+      },
+      "chart": {
+        "series-1": {
+          "$type": "color",
+          "$value": "#3378ff",
+          "$description": "Primary telemetry series (Zima Blue)"
+        },
+        "series-2": {
+          "$type": "color",
+          "$value": "#54c979",
+          "$description": "Secondary telemetry series (Emerald)"
+        },
+        "series-3": {
+          "$type": "color",
+          "$value": "#ffb224",
+          "$description": "Tertiary telemetry series (Amber)"
+        },
+        "series-4": {
+          "$type": "color",
+          "$value": "#a78bfa",
+          "$description": "Quaternary telemetry series (Violet)"
+        },
+        "series-5": {
+          "$type": "color",
+          "$value": "#ff795d",
+          "$description": "Alert telemetry series (Coral)"
+        }
+      },
+      "overlay": {
+        "scrim": {
+          "$type": "color",
+          "$value": "rgb(0 0 0 / 0.62)",
+          "$description": "Modal backdrop scrim"
+        },
+        "tooltip-bg": {
+          "$type": "color",
+          "$value": "#2e2e2b",
+          "$description": "Floating inverted tooltip background"
+        },
+        "tooltip-fg": {
+          "$type": "color",
+          "$value": "#f2f2ef",
+          "$description": "Floating tooltip foreground ink"
+        }
+      },
+      "control": {
+        "secondary-bg": {
+          "$type": "color",
+          "$value": "rgb(255 255 255 / 0.07)",
+          "$description": "Secondary button and neutral badge fill"
+        },
+        "switch-track": {
+          "$type": "color",
+          "$value": "rgb(255 255 255 / 0.18)",
+          "$description": "Unchecked switch track background"
+        },
+        "switch-thumb": {
+          "$type": "color",
+          "$value": "#f2f2ef",
+          "$description": "Switch and slider thumb surface"
+        },
+        "tabs-track": {
+          "$type": "color",
+          "$value": "rgb(255 255 255 / 0.07)",
+          "$description": "Segmented tabs pill track background"
+        },
+        "track": {
+          "$type": "color",
+          "$value": "rgb(255 255 255 / 0.07)",
+          "$description": "Progress and slider recessed track fill"
+        },
+        "tint": {
+          "$type": "color",
+          "$value": "rgb(255 255 255 / 0.06)",
+          "$description": "Interactive hover and active menu item highlight"
+        }
+      }
+    }
+  },
+  "radius": {
+    "xs": {
+      "$type": "dimension",
+      "$value": "4px",
+      "$description": "Kbd and micro chips"
+    },
+    "sm": {
+      "$type": "dimension",
+      "$value": "8px",
+      "$description": "Sidebar items, menu items, tooltips, sm inputs"
+    },
+    "control": {
+      "$type": "dimension",
+      "$value": "10px",
+      "$description": "Default inputs, textareas, select triggers (--radius)"
+    },
+    "md": {
+      "$type": "dimension",
+      "$value": "12px",
+      "$description": "Attachments, items, large inputs"
+    },
+    "panel": {
+      "$type": "dimension",
+      "$value": "14px",
+      "$description": "Popovers, dropdown menus, alerts, toasts"
+    },
+    "card": {
+      "$type": "dimension",
+      "$value": "16px",
+      "$description": "Cards, empty states, floating sidebars"
+    },
+    "dialog": {
+      "$type": "dimension",
+      "$value": "20px",
+      "$description": "Dialogs and alert dialogs (Figma Radius/Containers/xl)"
+    },
+    "pill": {
+      "$type": "dimension",
+      "$value": "9999px",
+      "$description": "Buttons, badges, switches, progress, segmented tabs (Figma Radius/Containers/Full)"
+    }
+  },
+  "spacing": {
+    "1": {
+      "$type": "dimension",
+      "$value": "4px",
+      "$description": "Tight gap"
+    },
+    "2": {
+      "$type": "dimension",
+      "$value": "8px",
+      "$description": "Figma Spacing/2"
+    },
+    "3": {
+      "$type": "dimension",
+      "$value": "12px",
+      "$description": "Control inline padding"
+    },
+    "4": {
+      "$type": "dimension",
+      "$value": "16px",
+      "$description": "Card inner padding"
+    },
+    "6": {
+      "$type": "dimension",
+      "$value": "24px",
+      "$description": "Section padding & dialog padding"
+    },
+    "14": {
+      "$type": "dimension",
+      "$value": "56px",
+      "$description": "Figma Settings single-line row height"
+    },
+    "16": {
+      "$type": "dimension",
+      "$value": "64px",
+      "$description": "Figma Window header height"
+    },
+    "52": {
+      "$type": "dimension",
+      "$value": "208px",
+      "$description": "Figma Settings sidebar width"
+    },
+    "1_5": {
+      "$type": "dimension",
+      "$value": "6px",
+      "$description": "Figma Spacing/1_5"
+    }
+  },
+  "controlHeight": {
+    "xs": {
+      "$type": "dimension",
+      "$value": "24px",
+      "$description": "Figma compact inline button / input / segmented control"
+    },
+    "sm": {
+      "$type": "dimension",
+      "$value": "32px",
+      "$description": "Figma Buttons/M, Drop down, sidebar item"
+    },
+    "default": {
+      "$type": "dimension",
+      "$value": "36px",
+      "$description": "Standard form button / input / select"
+    },
+    "lg": {
+      "$type": "dimension",
+      "$value": "40px",
+      "$description": "Prominent CTA / floating capsule button"
+    }
+  },
+  "typography": {
+    "fontFamily": {
+      "sans": {
+        "$type": "fontFamily",
+        "$value": "var(--font-sans, 'Inter Variable', 'Inter', 'SF Pro Text', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, system-ui, sans-serif)"
+      },
+      "display": {
+        "$type": "fontFamily",
+        "$value": "'Space Grotesk Variable', 'Space Grotesk', 'Inter Variable', sans-serif"
+      },
+      "mono": {
+        "$type": "fontFamily",
+        "$value": "var(--font-mono, 'JetBrains Mono Variable', 'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace)"
+      }
+    },
+    "fontSize": {
+      "xs": {
+        "$type": "dimension",
+        "$value": "12px",
+        "$description": "Figma Label"
+      },
+      "sm": {
+        "$type": "dimension",
+        "$value": "13px"
+      },
+      "base": {
+        "$type": "dimension",
+        "$value": "14px",
+        "$description": "Figma Base-strong"
+      },
+      "lg": {
+        "$type": "dimension",
+        "$value": "16px"
+      },
+      "xl": {
+        "$type": "dimension",
+        "$value": "18px"
+      },
+      "2xl": {
+        "$type": "dimension",
+        "$value": "22px"
+      },
+      "3xl": {
+        "$type": "dimension",
+        "$value": "28px"
+      }
+    }
+  },
+  "shadow": {
+    "light": {
+      "xs": {
+        "$type": "shadow",
+        "$value": "0 1px 2px rgb(25 25 24 / 0.055)"
+      },
+      "sm": {
+        "$type": "shadow",
+        "$value": "0 2px 8px rgb(25 25 24 / 0.07)"
+      },
+      "md": {
+        "$type": "shadow",
+        "$value": "0 8px 24px rgb(25 25 24 / 0.1)"
+      },
+      "lg": {
+        "$type": "shadow",
+        "$value": "0 16px 32px rgb(0 0 0 / 0.12), 0 4px 12px rgb(0 0 0 / 0.06)"
+      }
+    },
+    "dark": {
+      "xs": {
+        "$type": "shadow",
+        "$value": "0 1px 2px rgb(0 0 0 / 0.28)"
+      },
+      "sm": {
+        "$type": "shadow",
+        "$value": "0 4px 12px rgb(0 0 0 / 0.32)"
+      },
+      "md": {
+        "$type": "shadow",
+        "$value": "0 12px 32px rgb(0 0 0 / 0.42)"
+      },
+      "lg": {
+        "$type": "shadow",
+        "$value": "0 24px 56px rgb(0 0 0 / 0.56)"
+      }
+    }
+  }
+}

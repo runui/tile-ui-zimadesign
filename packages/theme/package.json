@@ -1,0 +1,61 @@
+{
+	"name": "@tile-ui/theme-zimadesign",
+	"version": "0.1.0",
+	"description": "Opt-in ZimaDesign 2.0 appearance for Tile UI with dynamic light and dark modes",
+	"keywords": [
+		"css-variables",
+		"design-system",
+		"scss",
+		"shadcn",
+		"theme",
+		"tile-ui",
+		"zimadesign",
+		"zimaos"
+	],
+	"homepage": "https://github.com/zmide/tile-ui-zimadesign/tree/main/packages/theme",
+	"bugs": {
+		"url": "https://github.com/zmide/tile-ui-zimadesign/issues"
+	},
+	"license": "MIT",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/zmide/tile-ui-zimadesign.git",
+		"directory": "packages/theme"
+	},
+	"files": [
+		"LICENSE",
+		"README.md",
+		"README.zh-CN.md",
+		"scss",
+		"dist",
+		"registry"
+	],
+	"type": "module",
+	"sideEffects": [
+		"**/*.css",
+		"**/*.scss"
+	],
+	"exports": {
+		"./theme.css": "./dist/theme.css",
+		"./theme.scss": "./scss/theme.scss",
+		"./registry/theme-zimadesign.json": "./registry/theme-zimadesign.json",
+		"./registry/registry.json": "./registry/registry.json"
+	},
+	"publishConfig": {
+		"access": "public",
+		"provenance": true
+	},
+	"scripts": {
+		"build": "node scripts/build.mjs",
+		"registry:build": "node scripts/build-registry.mjs",
+		"check:generated": "node scripts/check-generated.mjs",
+		"test": "node --test test/*.test.mjs"
+	},
+	"devDependencies": {
+		"@tile-ui/styles": "^1.1.6",
+		"sass": "^1.86.3"
+	},
+	"peerDependencies": {
+		"@tile-ui/styles": "^1.1.3"
+	}
+}

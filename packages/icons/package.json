@@ -1,0 +1,80 @@
+{
+	"name": "@tile-ui/theme-zimadesign-icons",
+	"version": "0.1.0",
+	"description": "Clean-room MIT geometric icon set for @tile-ui/theme-zimadesign (Raw SVG, Sprite, Core, React, Vue, Solid)",
+	"keywords": [
+		"icons",
+		"react",
+		"solid",
+		"svg",
+		"tile-ui",
+		"vue",
+		"zimadesign",
+		"zimaos"
+	],
+	"homepage": "https://github.com/zmide/tile-ui-zimadesign/tree/main/packages/icons",
+	"bugs": {
+		"url": "https://github.com/zmide/tile-ui-zimadesign/issues"
+	},
+	"license": "MIT",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/zmide/tile-ui-zimadesign.git",
+		"directory": "packages/icons"
+	},
+	"files": [
+		"LICENSE",
+		"README.md",
+		"README.zh-CN.md",
+		"svg",
+		"dist"
+	],
+	"type": "module",
+	"sideEffects": false,
+	"exports": {
+		".": {
+			"types": "./dist/index.d.ts",
+			"import": "./dist/index.js"
+		},
+		"./react": {
+			"types": "./dist/react/index.d.ts",
+			"import": "./dist/react/index.js"
+		},
+		"./vue": {
+			"types": "./dist/vue/index.d.ts",
+			"import": "./dist/vue/index.js"
+		},
+		"./solid": {
+			"types": "./dist/solid/index.d.ts",
+			"solid": "./dist/solid/index.jsx",
+			"import": "./dist/solid/index.js"
+		},
+		"./sprite.svg": "./dist/sprite.svg",
+		"./manifest.json": "./dist/manifest.json",
+		"./svg/*": "./svg/*"
+	},
+	"publishConfig": {
+		"access": "public",
+		"provenance": true
+	},
+	"scripts": {
+		"build": "node scripts/build.mjs",
+		"test": "node --test test/*.test.mjs"
+	},
+	"peerDependencies": {
+		"react": ">=18.0.0",
+		"solid-js": ">=1.8.0",
+		"vue": ">=3.3.0"
+	},
+	"peerDependenciesMeta": {
+		"react": {
+			"optional": true
+		},
+		"solid-js": {
+			"optional": true
+		},
+		"vue": {
+			"optional": true
+		}
+	}
+}
